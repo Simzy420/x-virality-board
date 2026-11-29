@@ -185,5 +185,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-11-29",
+  "repo": "cline/cline",
+  "stars": 71979,
+  "text": "everyone's pasting prompts into $200/mo AI plans this week. this is the free open-source coding agent that does the work instead\n\nCline: an AI coding agent that plans, edits your code, runs the terminal and fixes its own errors\n\n\u2192 any model: Claude, GPT, Gemini or local via Ollama\n\u2192 plan mode first, you approve every edit\n\u2192 runs tests, reads the error, patches it\n\u2192 MCP tools, multi-agent teams, scheduled jobs\n\u2192 71K+ GitHub stars, Apache-2.0\n\nplan. act. ship.\n\ngithub.com/cline/cline",
+  "video": "assets/2026-11-29.mp4",
+  "poster": "assets/2026-11-29-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
