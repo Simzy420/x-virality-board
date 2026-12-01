@@ -207,5 +207,16 @@
   "status": "scheduled",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-01",
+  "repo": "anomalyco/opencode",
+  "stars": 230389,
+  "text": "Holy f*ck, the open-source coding agent with more GitHub stars than Claude Code, Codex or Gemini CLI\n\nOpenCode. 230K stars. MIT.\n\n\u2192 runs in your terminal + desktop app (beta)\n\u2192 Tab between 2 agents: build (full access) and plan (read-only, asks before bash)\n\u2192 @general subagent for multistep tasks\n\u2192 bring your own model: Claude, GPT, Gemini or local\n\nstop renting your agent. own it.\n\ngithub.com/anomalyco/opencode",
+  "video": "assets/2026-12-01.mp4",
+  "poster": "assets/2026-12-01-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
