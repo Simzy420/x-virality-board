@@ -218,5 +218,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-02",
+  "repo": "Shubhamsaboo/awesome-llm-apps",
+  "stars": 146564,
+  "text": "Holy f*ck, 100+ AI agents you can clone and run today\n\nawesome-llm-apps. 146K stars. Apache-2.0.\n\n\u2192 finance agent team in ~20 lines\n\u2192 research + legal agent teams\n\u2192 MCP agents that drive a browser\n\u2192 RAG, voice + skills\n\nbring your own API key.\n\ngithub.com/Shubhamsaboo/awesome-llm-apps",
+  "video": "assets/2026-12-02.mp4",
+  "poster": "assets/2026-12-02-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
