@@ -229,5 +229,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-03",
+  "repo": "infiniflow/ragflow",
+  "stars": 95096,
+  "text": "Holy f*ck, RAGFlow 1.0 is out. Dump your docs in, get an AI agent that cites sources\n\n95K stars. Apache-2.0. Self-host it, BYO LLM.\n\n\u2192 PDFs, scans, Word, Excel, web pages\n\u2192 multi-step agentic retrieval\n\u2192 builds wikis, graphs + mind maps\n\ngithub.com/infiniflow/ragflow",
+  "video": "assets/2026-12-03.mp4",
+  "poster": "assets/2026-12-03-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
