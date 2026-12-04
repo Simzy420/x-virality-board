@@ -245,7 +245,7 @@
   "date": "2026-12-04",
   "repo": "unclecode/crawl4ai",
   "stars": 88476,
-  "text": "Holy f*ck, this open-source crawler turns any website into clean Markdown your AI agent can actually read\n\n88K stars. Apache-2.0. Self-host it with Python or Docker.\n\n\u2192 real browser, handles JS-heavy pages\n\u2192 LLM-ready Markdown for RAG\n\u2192 structured JSON extraction + MCP for Claude Code\n\ngithub.com/unclecode/crawl4ai",
+  "text": "Holy f*ck, this open-source crawler turns any website into clean Markdown for your AI agent\n\n88K stars. Apache-2.0. Self-host it.\n\n\u2192 real browser, handles JS pages\n\u2192 LLM-ready Markdown for RAG\n\u2192 JSON extraction + MCP for Claude Code\n\ngithub.com/unclecode/crawl4ai",
   "video": "assets/2026-12-04.mp4",
   "poster": "assets/2026-12-04-poster.png",
   "status": "scheduled",
