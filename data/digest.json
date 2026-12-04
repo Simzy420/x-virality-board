@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "handle": "Big_Brain_Ape",
  "watchlist": [
   "thegreatest_sv",
@@ -10,20 +10,11 @@
   "0xcodez"
  ],
  "recommended_time": "7:30 AM Boise (MT)",
- "notes": "Hot: trading-agent prompts for Claude Code/Grok Bot (rohonchain 329K, 170K), Elon/GrokBot hooks (bober_smart 229K), 'save this' agent paper lists (0xcodez 149K), Anthropic hooks (cyrilxbt 176K). Pick: RAGFlow 1.0 \u2014 open-source RAG engine + agents with cited answers.",
+ "notes": "Watchlist Dec 1-4: Grok Bot trading-agent prompts, Anthropic GitHub drops (anthropics/skills, courses), Gemini 4 Neon courses dominate. Today's pick: Crawl4AI (88K stars), not pushed by watchlist.",
  "hits": [
   {
-   "account": "rohonchain",
-   "views": 329291,
-   "url": "https://x.com/RohOnChain/status/2127432475995672592",
-   "text": "SOMEONE LEAKED THE PROMPT FOR CREATING TRADING AGENTS. YOU PASTE IT INTO CLAUDE CODE AND IT SETS UP THE BOT WHILE YOU GRAB A COFFEE\n\nNo codi",
-   "repos": [],
-   "created_at": "2026-11-30T16:00:02.000Z",
-   "star": true
-  },
-  {
    "account": "bober_smart",
-   "views": 229132,
+   "views": 261424,
    "url": "https://x.com/Bober_smart/status/2127848588537405925",
    "text": "There is no catch and that scares me\nElon Musk posted an idea that hit 28 million views:\n\n\"Stop building startups. buy boring internet real ",
    "repos": [],
@@ -32,16 +23,16 @@
   },
   {
    "account": "cyrilxbt",
-   "views": 176481,
-   "url": "https://x.com/cyrilXBT/status/2127625991203803239",
-   "text": "THE CEO OF ANTHROPIC WAS ASKED WHAT A KID FINISHING HIGH SCHOOL SHOULD DO RIGHT NOW.\n\nHe didn't sugarcoat it.\n\n\"AI can already do the job of",
+   "views": 193481,
+   "url": "https://x.com/cyrilXBT/status/2128286132550914499",
+   "text": "https://t.co/nYJZYSnX9r",
    "repos": [],
-   "created_at": "2026-12-01T04:49:00.000Z",
+   "created_at": "2026-12-03T00:32:10.000Z",
    "star": true
   },
   {
    "account": "rohonchain",
-   "views": 170133,
+   "views": 185688,
    "url": "https://x.com/RohOnChain/status/2128137418746536073",
    "text": "i still don't understand why everyone is NOT building 24/7 trading agents with Grok Bot\n\nit will probably make you a lot of money & definite",
    "repos": [],
@@ -49,8 +40,17 @@
    "star": true
   },
   {
+   "account": "cyrilxbt",
+   "views": 171363,
+   "url": "https://x.com/cyrilXBT/status/2128417734795174138",
+   "text": "MARC ANDREESSEN WENT ON ROGAN FOR OVER 3 HOURS. HERE ARE THE 17 THINGS WORTH YOUR ATTENTION.\n\n1. AGI is already here, in his view. He says t",
+   "repos": [],
+   "created_at": "2026-12-03T09:15:06.000Z",
+   "star": true
+  },
+  {
    "account": "0xcodez",
-   "views": 149257,
+   "views": 159342,
    "url": "https://x.com/0xCodez/status/2127863400193573327",
    "text": "these 13-papers on \"AI agents\" will totally change how you build agents\n\nsave it so you don't lose it. all links below \u2193 https://t.co/VhF2kY",
    "repos": [],
@@ -59,34 +59,36 @@
   },
   {
    "account": "bober_smart",
-   "views": 107820,
-   "url": "https://x.com/Bober_smart/status/2127487562713616889",
-   "text": "Elon Musk reposted my GrokBot guide and I still don't get why so few people run it. Mine took $48 to $3,175 by morning\n\nHonestly, I thought ",
-   "repos": [],
-   "created_at": "2026-11-30T19:38:56.000Z",
+   "views": 56983,
+   "url": "https://x.com/Bober_smart/status/2128218712763211825",
+   "text": "This is the most INSANE github repo in trading right now\n\nReal trading firms spend millions a year on analysts, researchers, traders and ris",
+   "repos": [
+    "TauricResearch/TradingAgents"
+   ],
+   "created_at": "2026-12-02T20:04:16.000Z",
    "star": true
   },
   {
-   "account": "0xcodez",
-   "views": 53983,
-   "url": "https://x.com/0xCodez/status/2127435308899745928",
-   "text": "f*ck, Theo just released his personal T3CODE.MD for building agents team with Opus, Neon &amp; GrokBot \n\nthis is a f*cking game-changer.\n\nse",
+   "account": "rohonchain",
+   "views": 52362,
+   "url": "https://x.com/RohOnChain/status/2128550174939373614",
+   "text": "Holy f*ck, i just turned Grok Bot into a full team of 24/7 trading agents...\n\nOvernight it researches whole market &amp; gives you a trading",
    "repos": [],
-   "created_at": "2026-11-30T16:11:18.000Z",
+   "created_at": "2026-12-03T18:01:22.000Z",
    "star": true
   },
   {
    "account": "cyrilxbt",
-   "views": 25945,
+   "views": 26412,
    "url": "https://x.com/cyrilXBT/status/2127685408641392784",
-   "text": "\ud83d\udea8 SOMEONE LEAKED THE PROMPT THAT BUILDS A FULL TRADING AGENT INSIDE CLAUDE CODE\n\nYou paste it. Claude builds the bot while you grab a coffe",
+   "text": "\ud83d\udea8 SOMEONE LEAKED THE PROMPT THAT BUILDS A FULL TRADING AGENT INSIDE CLAUDE CODE\n\nYou paste it. Claude builds the bot while you grab a coffee",
    "repos": [],
    "created_at": "2026-12-01T08:45:06.000Z",
    "star": true
   },
   {
    "account": "rohonchain",
-   "views": 23755,
+   "views": 24301,
    "url": "https://x.com/RohOnChain/status/2127850293035733407",
    "text": "I am begging you to paste this into Claude Fable 5.2 tonight...\n\nIt will build your first full team of AI trading agents with market researc",
    "repos": [],
@@ -94,152 +96,43 @@
    "star": true
   },
   {
-   "account": "bober_smart",
-   "views": 23093,
-   "url": "https://x.com/Bober_smart/status/2128218712763211825",
-   "text": "This is the most INSANE github repo in trading right now\n\nReal trading firms spend millions a year on analysts, researchers, traders and ris",
-   "repos": [],
-   "created_at": "2026-12-02T20:04:16.000Z",
-   "star": true
-  },
-  {
    "account": "0xgenai",
-   "views": 21081,
-   "url": "https://x.com/0xGenAi/status/2127493403097358834",
-   "text": "He kept a generator in the living room for GTA 6 night. At zero we found out why\n\nCreated by Seedance 2.5 on @makeugc\n\nWatch the lamp the se",
+   "views": 24106,
+   "url": "https://x.com/0xGenAi/status/2128534980985012651",
+   "text": "holy f*ck, SpaceXSI just plugged Grok Bot into 12 small business apps\n\nQuickBooks, Gusto, HubSpot, Shopify, WhatsApp Business, Google Ads an",
    "repos": [],
-   "created_at": "2026-11-30T20:02:08.000Z",
+   "created_at": "2026-12-03T17:01:00.000Z",
+   "star": true
+  },
+  {
+   "account": "0xcodez",
+   "views": 18631,
+   "url": "https://x.com/0xCodez/status/2128540868579840330",
+   "text": "f*ck, SpaceXSI engineer just realesed their internal Notion with rules for GrokBot setup \n\n\u2192 https://t.co/xwP3dI5dlU\n\ni\u2019m begging you to ask",
+   "repos": [],
+   "created_at": "2026-12-03T17:24:24.000Z",
    "star": true
   },
   {
    "account": "cyrilxbt",
-   "views": 18331,
-   "url": "https://x.com/cyrilXBT/status/2128286132550914499",
-   "text": "https://t.co/nYJZYSnX9r",
-   "repos": [],
-   "created_at": "2026-12-03T00:32:10.000Z",
-   "star": true
-  },
-  {
-   "account": "thegreatest_sv",
-   "views": 17060,
-   "url": "https://x.com/thegreatest_sv/status/2127398756748280214",
-   "text": "99% OF PEOPLE WILL MISS THESE TOOLS AND WILL BE REPLACED IN 2027 \n\nI asked Claude Opus 5.5 to animate a real tongue: tip flicks driven by a ",
-   "repos": [],
-   "created_at": "2026-11-30T13:46:03.000Z",
-   "star": true
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 10192,
-   "url": "https://x.com/cyrilXBT/status/2127383400298545156",
-   "text": "I TEAMED UP WITH @TRADINGVIEW TO GIVE AWAY 4 FREE SUBSCRIPTIONS. INCLUDING THEIR TOP PLAN.\n\nEvery chart I post here is made on TradingView.\n",
-   "repos": [],
-   "created_at": "2026-11-30T12:45:02.000Z",
-   "star": true
-  },
-  {
-   "account": "thegreatest_sv",
-   "views": 9497,
-   "url": "https://x.com/thegreatest_sv/status/2127470943589085663",
-   "text": "THESE TOOLS WILL MAKE YOU UNFIREABLE IN 2027\n\nI asked Claude Opus 5.5 to animate a real right lower leg, skin off, side view: calf raises, t",
-   "repos": [],
-   "created_at": "2026-11-30T18:32:54.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 9277,
+   "views": 9473,
    "url": "https://x.com/cyrilXBT/status/2127647653924372735",
    "text": "ANTHROPIC JUST PUT THE CLAUDE SETUPS ITS OWN TEAMS USE ON GITHUB.\n\nMost people are still starting every project from an empty chat.\n\nYou don",
-   "repos": [],
+   "repos": [
+    "anthropics/claude-code-playground",
+    "anthropics/claude-plugins-official",
+    "anthropics/claude-quickstarts",
+    "anthropics/knowledge-work-plugins",
+    "anthropics/launch-your-agent",
+    "anthropics/prompt-eng-interactive-tutorial",
+    "anthropics/skills"
+   ],
    "created_at": "2026-12-01T06:15:05.000Z",
    "star": false
   },
   {
    "account": "cyrilxbt",
-   "views": 8463,
-   "url": "https://x.com/cyrilXBT/status/2127742025454039152",
-   "text": "how cooked is your crypto bag? https://t.co/QVxGRR48ag",
-   "repos": [],
-   "created_at": "2026-12-01T12:30:05.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 8076,
-   "url": "https://x.com/cyrilXBT/status/2127606112761368771",
-   "text": "THE CEO OF NVIDIA SAID NOBODY SHOULD HAVE TO LEARN TO CODE. THE MAN WHO TAUGHT AI TO MILLIONS SAID THAT'S THE WORST ADVICE EVER GIVEN.\n\nTwo ",
-   "repos": [],
-   "created_at": "2026-12-01T03:30:00.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 7538,
-   "url": "https://x.com/cyrilXBT/status/2128032672446562304",
-   "text": "ANTHROPIC PUT ITS ENTIRE CLAUDE COURSE ON GITHUB FOR FREE\n\n5 courses written by the team that built Claude:\n\n\u2192 API fundamentals: keys, param",
-   "repos": [],
-   "created_at": "2026-12-02T07:45:00.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 7488,
-   "url": "https://x.com/cyrilXBT/status/2128100625816989733",
-   "text": "you'd better learn these AI tools while most people are still ignoring them\n\n1. Claude \u2192 solve anything\n\n2. NotebookLM \u2192 learn anything\n\n3. ",
-   "repos": [],
-   "created_at": "2026-12-02T12:15:02.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 7192,
-   "url": "https://x.com/cyrilXBT/status/2127978735592698203",
-   "text": "THE CEO OF ANTHROPIC WARNED AI COULD WIPE OUT HALF OF ALL ENTRY LEVEL WHITE COLLAR JOBS. HERE'S WHAT NEW GRADS SHOULD DO RIGHT NOW.\n\nHe didn",
-   "repos": [],
-   "created_at": "2026-12-02T04:10:41.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 7069,
-   "url": "https://x.com/cyrilXBT/status/2127723140545675453",
-   "text": "the AI companies making the most money (and the indie devs quietly printing next to them) https://t.co/KfFfZkiykm",
-   "repos": [],
-   "created_at": "2026-12-01T11:15:02.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 6720,
-   "url": "https://x.com/cyrilXBT/status/2128066693453008908",
-   "text": "ANTHROPIC WILL PAY YOU $85,000 TO BUILD AI TOOLS\n\nNo degree. No coding background. No years of experience.\n\nIt's called Claude Corps: a 12 m",
-   "repos": [],
-   "created_at": "2026-12-02T10:00:11.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 6673,
-   "url": "https://x.com/cyrilXBT/status/2128013806353920309",
-   "text": "Stanford just quietly released an entire course on building AI agents.\n\nhttps://t.co/ZEhNZ8yO11\n\nDon\u2019t sleep on it - save that link now.",
-   "repos": [],
-   "created_at": "2026-12-02T06:30:02.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 6524,
-   "url": "https://x.com/cyrilXBT/status/2128082006248759499",
-   "text": "the small AI startups making the most money right now https://t.co/nHRQFZIMHC",
-   "repos": [],
-   "created_at": "2026-12-02T11:01:02.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 6508,
+   "views": 9290,
    "url": "https://x.com/cyrilXBT/status/2128349795169530066",
    "text": "holy f*ck, Gemini 4 Neon can run an AI employee that works while you sleep\n\n7 steps, full course, all from Google's own docs\n\nthis is pure f",
    "repos": [],
@@ -248,16 +141,63 @@
   },
   {
    "account": "cyrilxbt",
-   "views": 6266,
-   "url": "https://x.com/cyrilXBT/status/2127666519589154872",
-   "text": "NEVER.. paying for ai images\n\nhttps://t.co/KnbieHPeVj\n\nsave it rn",
+   "views": 9267,
+   "url": "https://x.com/cyrilXBT/status/2128398929863774685",
+   "text": "holy f*ck, Anthropic quietly wrote down the 7 agent patterns behind every serious Claude build\n\nand almost nobody has read it\n\ni turned it i",
    "repos": [],
-   "created_at": "2026-12-01T07:30:03.000Z",
+   "created_at": "2026-12-03T08:00:23.000Z",
    "star": false
   },
   {
    "account": "cyrilxbt",
-   "views": 5843,
+   "views": 8698,
+   "url": "https://x.com/cyrilXBT/status/2128689529569886263",
+   "text": "3.6 YEARS AGO THIS WAS THE BEST AI IN THE WORLD. LOOK AT IT NOW. https://t.co/ZGr77W4e7Y",
+   "repos": [],
+   "created_at": "2026-12-04T03:15:07.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 8593,
+   "url": "https://x.com/cyrilXBT/status/2127742025454039152",
+   "text": "how cooked is your crypto bag? https://t.co/QVxGRR48ag",
+   "repos": [],
+   "created_at": "2026-12-01T12:30:05.000Z",
+   "star": false
+  },
+  {
+   "account": "rohonchain",
+   "views": 7998,
+   "url": "https://x.com/RohOnChain/status/2128485357834649870",
+   "text": "if you hold ANY crypto, I am begging you to paste this into Grok Bot or just tag bot below RIGHT NOW...\n\nthis is f*cking SERIOUS\n\nit upgrade",
+   "repos": [],
+   "created_at": "2026-12-03T13:43:49.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 7933,
+   "url": "https://x.com/cyrilXBT/status/2128032672446562304",
+   "text": "ANTHROPIC PUT ITS ENTIRE CLAUDE COURSE ON GITHUB FOR FREE\n\n5 courses written by the team that built Claude:\n\n\u2192 API fundamentals: keys, param",
+   "repos": [
+    "anthropics/courses"
+   ],
+   "created_at": "2026-12-02T07:45:00.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 7848,
+   "url": "https://x.com/cyrilXBT/status/2128100625816989733",
+   "text": "you'd better learn these AI tools while most people are still ignoring them\n\n1. Claude \u2192 solve anything\n\n2. NotebookLM \u2192 learn anything\n\n3. ",
+   "repos": [],
+   "created_at": "2026-12-02T12:15:02.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 7805,
    "url": "https://x.com/cyrilXBT/status/2128316541653676422",
    "text": "THE CEO OF NVIDIA WAS ASKED WHICH COLLEGE DEGREE IS AI PROOF. HIS ANSWER: \"IT WON'T MATTER.\"\n\nHe didn't sugarcoat it.\n\nParents everywhere ar",
    "repos": [],
@@ -266,43 +206,88 @@
   },
   {
    "account": "cyrilxbt",
-   "views": 5795,
+   "views": 7522,
+   "url": "https://x.com/cyrilXBT/status/2127978735592698203",
+   "text": "THE CEO OF ANTHROPIC WARNED AI COULD WIPE OUT HALF OF ALL ENTRY LEVEL WHITE COLLAR JOBS. HERE'S WHAT NEW GRADS SHOULD DO RIGHT NOW.\n\nHe didn",
+   "repos": [],
+   "created_at": "2026-12-02T04:10:41.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 7195,
+   "url": "https://x.com/cyrilXBT/status/2127723140545675453",
+   "text": "the AI companies making the most money (and the indie devs quietly printing next to them) https://t.co/KfFfZkiykm",
+   "repos": [],
+   "created_at": "2026-12-01T11:15:02.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 7041,
+   "url": "https://x.com/cyrilXBT/status/2128066693453008908",
+   "text": "ANTHROPIC WILL PAY YOU $85,000 TO BUILD AI TOOLS\n\nNo degree. No coding background. No years of experience.\n\nIt's called Claude Corps: a 12 m",
+   "repos": [],
+   "created_at": "2026-12-02T10:00:11.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 6955,
+   "url": "https://x.com/cyrilXBT/status/2128013806353920309",
+   "text": "Stanford just quietly released an entire course on building AI agents.\n\nhttps://t.co/ZEhNZ8yO11\n\nDon\u2019t sleep on it - save that link now.",
+   "repos": [],
+   "created_at": "2026-12-02T06:30:02.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 6892,
+   "url": "https://x.com/cyrilXBT/status/2128082006248759499",
+   "text": "the small AI startups making the most money right now https://t.co/nHRQFZIMHC",
+   "repos": [],
+   "created_at": "2026-12-02T11:01:02.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 6392,
+   "url": "https://x.com/cyrilXBT/status/2127666519589154872",
+   "text": "NEVER.. paying for ai images\n\nhttps://t.co/KnbieHPeVj\n\nsave it rn",
+   "repos": [],
+   "created_at": "2026-12-01T07:30:03.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 6089,
+   "url": "https://x.com/cyrilXBT/status/2128376185855869061",
+   "text": "BILL GATES WAS ASKED IF WE'LL STILL NEED HUMANS. HIS ANSWER: NOT FOR MOST THINGS.\n\nHe said it on The Tonight Show.\n\nThen he explained.\n\n\"Int",
+   "repos": [],
+   "created_at": "2026-12-03T06:30:00.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 6036,
    "url": "https://x.com/cyrilXBT/status/2128047778899329257",
-   "text": "\ud83d\udea8 BREAKING: CANADA'S GOVERNMENT WAS HIT BY AN AI-ASSISTED CYBERATTACK. THE HACKERS WERE INSIDE FOR WEEKS BEFORE ANYONE NOTICED.\n\nPrime Mini",
+   "text": "\ud83d\udea8 BREAKING: CANADA'S GOVERNMENT WAS HIT BY AN AI-ASSISTED CYBERATTACK. THE HACKERS WERE INSIDE FOR WEEKS BEFORE ANYONE NOTICED.\n\nPrime Minis",
    "repos": [],
    "created_at": "2026-12-02T08:45:02.000Z",
    "star": false
   },
   {
-   "account": "cyrilxbt",
-   "views": 5674,
-   "url": "https://x.com/cyrilXBT/status/2128417734795174138",
-   "text": "MARC ANDREESSEN WENT ON ROGAN FOR OVER 3 HOURS. HERE ARE THE 17 THINGS WORTH YOUR ATTENTION.\n\n1. AGI is already here, in his view. He says t",
+   "account": "0xcodez",
+   "views": 5729,
+   "url": "https://x.com/0xCodez/status/2128154862810542368",
+   "text": "holy f*ck, SpaceXSI team just released 10 GrokBot agent patterns to automate all tasks and lower usage limits.\n\nthis is pure f*cking gold.\n\n",
    "repos": [],
-   "created_at": "2026-12-03T09:15:06.000Z",
+   "created_at": "2026-12-02T15:50:33.000Z",
    "star": false
   },
   {
    "account": "cyrilxbt",
-   "views": 5551,
-   "url": "https://x.com/cyrilXBT/status/2127700488351314082",
-   "text": "the AI twitter alignment chart: https://t.co/X9DLSsJnoM",
-   "repos": [],
-   "created_at": "2026-12-01T09:45:01.000Z",
-   "star": false
-  },
-  {
-   "account": "bober_smart",
-   "views": 5549,
-   "url": "https://x.com/Bober_smart/status/2127389822884995434",
-   "text": "Rockstar quietly turned gta modding into a paid storefront. almost nobody is positioned for it\n\nYou were waiting for nov 19 to play it\nthe p",
-   "repos": [],
-   "created_at": "2026-11-30T13:10:33.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 5357,
+   "views": 5690,
    "url": "https://x.com/cyrilXBT/status/2128132397015216222",
    "text": "Looking for small and solid Ecom brands in Toronto to invest in. Only serious brand owners. Should already have some motion going. Tag a bra",
    "repos": [],
@@ -310,12 +295,66 @@
    "star": false
   },
   {
+   "account": "cyrilxbt",
+   "views": 5673,
+   "url": "https://x.com/cyrilXBT/status/2127700488351314082",
+   "text": "the AI twitter alignment chart: https://t.co/X9DLSsJnoM",
+   "repos": [],
+   "created_at": "2026-12-01T09:45:01.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 5598,
+   "url": "https://x.com/cyrilXBT/status/2128440364122218863",
+   "text": "i finally cracked AI writing that doesn't sound like AI... without a single humanizer tool\n\nevery draft i got sounded like ChatGPT. tried ev",
+   "repos": [],
+   "created_at": "2026-12-03T10:45:01.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 5590,
+   "url": "https://x.com/cyrilXBT/status/2128455457601917047",
+   "text": "my pick right now: Gemini 4 Neon >> Opus 5.5\n\nand it's not close\n\n\u2192 clarity: Gemini talks in plain English. Opus buries you in dense jargon\n",
+   "repos": [],
+   "created_at": "2026-12-03T11:45:00.000Z",
+   "star": false
+  },
+  {
    "account": "0xcodez",
-   "views": 5264,
+   "views": 5465,
    "url": "https://x.com/0xCodez/status/2127795864320020866",
    "text": "f*ck, Google just released a 1-hour course on building fully autonomous agent teams with Gemini 4 Neon\n\nthey also made GEMINI .md file that ",
    "repos": [],
    "created_at": "2026-12-01T16:04:01.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 5398,
+   "url": "https://x.com/cyrilXBT/status/2128712187078394236",
+   "text": "THE CEO OF GOOGLE DEEPMIND WAS ASKED WHAT KIDS SHOULD STUDY. HE DIDN'T SAY CODING.\n\nDemis Hassabis.\n\nNobel Prize winner.\n\nStanding in an anc",
+   "repos": [],
+   "created_at": "2026-12-04T04:45:09.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 5330,
+   "url": "https://x.com/cyrilXBT/status/2128740585452249154",
+   "text": "SAM ALTMAN SAID HIS KIDS WILL NEVER BE SMARTER THAN AI. SO WHAT ARE WE SUPPOSED TO TEACH OURS?\n\nHe said it on OpenAI's own podcast.\n\n\"My kid",
+   "repos": [],
+   "created_at": "2026-12-04T06:38:00.000Z",
+   "star": false
+  },
+  {
+   "account": "rohonchain",
+   "views": 5182,
+   "url": "https://x.com/RohOnChain/status/2127758895191908475",
+   "text": "i found the EXACT way to see what INSIDERS are doing with any stock\n\nTipRanks just launched its NEW MCP & it plugs live prices, insider fili",
+   "repos": [],
+   "created_at": "2026-12-01T13:37:07.000Z",
    "star": false
   }
  ]
