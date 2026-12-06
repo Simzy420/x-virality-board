@@ -270,7 +270,7 @@
   "text": "Holy f*ck, this open-source repo turns your AI coding agent into a senior engineer\n\n333K+ stars. MIT. Free.\n\n\u2192 brainstorms the spec before writing code\n\u2192 bite-size plans + strict red/green TDD\n\u2192 subagents build and review each task\n\u2192 works in Claude Code, Codex, Cursor, Gemini CLI\n\ngithub.com/obra/superpowers",
   "video": "assets/2026-12-06.mp4",
   "poster": "assets/2026-12-06-poster.png",
-  "status": "drafted",
+  "status": "scheduled",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
  }
