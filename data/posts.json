@@ -273,5 +273,16 @@
   "status": "scheduled",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-07",
+  "repo": "microsoft/ai-agents-for-beginners",
+  "stars": 82289,
+  "text": "Holy f*ck, Microsoft has a free 18-lesson course that teaches you to build AI agents from zero\n\n82K+ stars. MIT. Free.\n\n\u2192 tool use, agentic RAG, planning + multi-agent patterns\n\u2192 MCP, A2A, context engineering + agent memory\n\u2192 written lessons with Python code samples\n\u2192 goes all the way to production, security + local agents\n\ngithub.com/microsoft/ai-agents-for-beginners",
+  "video": "assets/2026-12-07.mp4",
+  "poster": "assets/2026-12-07-poster.png",
+  "status": "scheduled",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
