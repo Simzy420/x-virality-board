@@ -284,5 +284,16 @@
   "status": "scheduled",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-08",
+  "repo": "punkpeye/awesome-mcp-servers",
+  "stars": 98938,
+  "text": "Holy f*ck, someone built the ultimate cheat sheet for giving your AI agent superpowers\n\n98K+ stars. MIT. Free.\n\n\u2192 thousands of MCP servers in one curated list\n\u2192 60 categories: browser automation, databases, files, search\n\u2192 coding agents, memory, finance, social media + more\n\u2192 plug one in and your agent can actually do things\n\ngithub.com/punkpeye/awesome-mcp-servers",
+  "video": "assets/2026-12-08.mp4",
+  "poster": "assets/2026-12-08-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
