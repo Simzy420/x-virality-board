@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "handle": "Big_Brain_Ape",
  "watchlist": [
   "thegreatest_sv",
@@ -10,11 +10,11 @@
   "0xcodez"
  ],
  "recommended_time": "7:30 AM Boise (MT)",
- "notes": "Watchlist meta: Grok Bot trading-desk prompts (bober_smart 2.1M, rohonchain 369K), DESIGN.md design-systems repo (0xgenai 113K), Lauren Tan software-factory notes (0xcodez 92K). Pick: awesome-mcp-servers \u2014 tools for agents, not pushed by the watchlist.",
+ "notes": "Meta today: multi-agent AI trading desks + 'send this to your Grok Bot' prompts (RohOnChain 1.88M, Bober_smart 2.09M). Pick: virattt/ai-hedge-fund (65K stars) \u2014 AI investor agents that vote, paper trade + backtest.",
  "hits": [
   {
    "account": "bober_smart",
-   "views": 2085018,
+   "views": 2092989,
    "url": "https://x.com/Bober_smart/status/2129574755858559288",
    "text": "It becomes too easy. A 20-year-old university student pulled in $9,231.20 over a 7-hour stretch\n\nHe started with $126.90, fired up a Grok Bo",
    "repos": [],
@@ -23,16 +23,25 @@
   },
   {
    "account": "rohonchain",
-   "views": 369433,
-   "url": "https://x.com/RohOnChain/status/2129215678280593735",
-   "text": "AI trading is probably the fastest way to make MILLIONS in 2027\n\ni wrote a 9-page blueprint on exactly how to turn Grok Bot into a TRADING B",
+   "views": 1877071,
+   "url": "https://x.com/RohOnChain/status/2130371698428158378",
+   "text": "if you're an investor & want to make HUGE money in 2027, read this word by word!!!!\n\nGoldman Sachs, JP Morgan & other TOP investment banks d",
    "repos": [],
-   "created_at": "2026-12-05T14:05:51.000Z",
+   "created_at": "2026-12-08T18:39:27.000Z",
+   "star": true
+  },
+  {
+   "account": "0xcodez",
+   "views": 114707,
+   "url": "https://x.com/0xCodez/status/2130336836799070619",
+   "text": "if you really want to change your life in 2027, and don\u2019t want you to spend days figuring out how to do it.\n\nsend this article to your GrokB",
+   "repos": [],
+   "created_at": "2026-12-08T16:20:56.000Z",
    "star": true
   },
   {
    "account": "0xgenai",
-   "views": 112564,
+   "views": 113816,
    "url": "https://x.com/0xGenAi/status/2129629443018649670",
    "text": "WHAT THE F*CK...\n\nsomeone turned the design systems of Apple, Spotify, Claude and 130+ more sites into plain DESIGN.md files\n\n135K stars on ",
    "repos": [],
@@ -41,7 +50,16 @@
   },
   {
    "account": "rohonchain",
-   "views": 106946,
+   "views": 112622,
+   "url": "https://x.com/RohOnChain/status/2130303829258469511",
+   "text": "i am begging you to copy the link to this article &amp; send it to Grok Bot, then tell it:\n\n\"read this article &amp; build me the same team ",
+   "repos": [],
+   "created_at": "2026-12-08T14:09:46.000Z",
+   "star": true
+  },
+  {
+   "account": "rohonchain",
+   "views": 109869,
    "url": "https://x.com/RohOnChain/status/2129616583303864699",
    "text": "I BUILT A PROFITABLE 24/7 AI TRADING BOT WITH CLAUDE\n\n&amp; wrote down every single step into a 6-page research paper\n\nthis setup shows EXAC",
    "repos": [],
@@ -49,17 +67,8 @@
    "star": true
   },
   {
-   "account": "0xcodez",
-   "views": 92106,
-   "url": "https://x.com/0xCodez/status/2129682432357957650",
-   "text": "holy f*ck, Lauren Tan shared her notes for building software factories with GrokBot\n\nf*ck, this is worth more than 100 GrokBot articles\n\ni\u2019m",
-   "repos": [],
-   "created_at": "2026-12-06T21:00:34.000Z",
-   "star": true
-  },
-  {
    "account": "rohonchain",
-   "views": 90857,
+   "views": 103230,
    "url": "https://x.com/RohOnChain/status/2129950952270831697",
    "text": "SOMEONE LEAKED THE PROMPT FOR BUILDING A COMPLETE AI TRADING TEAM INSIDE GROK BOT.\n\nYOU PASTE IT INTO GROK BOT AND IT BUILDS A SIX-AGENT TRA",
    "repos": [],
@@ -67,46 +76,17 @@
    "star": true
   },
   {
-   "account": "bober_smart",
-   "views": 40172,
-   "url": "https://x.com/Bober_smart/status/2129208750107922871",
-   "text": "This is getting very dangerous. Traditional call centers and front-desk receptionists are going to lose their jobs in 2027\n\nElon Musk's team",
+   "account": "0xcodez",
+   "views": 94056,
+   "url": "https://x.com/0xCodez/status/2129682432357957650",
+   "text": "holy f*ck, Lauren Tan shared her notes for building software factories with GrokBot\n\nf*ck, this is worth more than 100 GrokBot articles\n\ni\u2019m",
    "repos": [],
-   "created_at": "2026-12-05T13:38:19.000Z",
-   "star": true
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 33606,
-   "url": "https://x.com/cyrilXBT/status/2129467123198226615",
-   "text": "gemini 4 neon(high) paired with janestreet\u2019s socratic-tutor skill is the easiest shortcut to getting hooked on learning\n\nhttps://t.co/FSIB3v",
-   "repos": [
-    "github.com/janestreet/agent_skills"
-   ],
-   "created_at": "2026-12-06T06:45:00.000Z",
-   "star": true
-  },
-  {
-   "account": "0xgenai",
-   "views": 31011,
-   "url": "https://x.com/0xGenAi/status/2128904671548838170",
-   "text": "Every site your Grok Bot builds screams AI: purple gradient, pill buttons, Inter everywhere, cards inside cards.\n\nThese 10 design skills fix",
-   "repos": [],
-   "created_at": "2026-12-04T17:30:01.000Z",
+   "created_at": "2026-12-06T21:00:34.000Z",
    "star": true
   },
   {
    "account": "0xcodez",
-   "views": 30550,
-   "url": "https://x.com/0xCodez/status/2129321748856221953",
-   "text": "holy f*ck, Lauren Tan just shared her personal software factory setup powered by GrokBot agents \n\nthis is f*cking gold\n\nsend this post and i",
-   "repos": [],
-   "created_at": "2026-12-05T21:07:20.000Z",
-   "star": true
-  },
-  {
-   "account": "0xcodez",
-   "views": 29222,
+   "views": 32128,
    "url": "https://x.com/0xCodez/status/2129964186138808796",
    "text": "how i see every personal agent https://t.co/lGOjhUWcEX",
    "repos": [],
@@ -115,25 +95,7 @@
   },
   {
    "account": "bober_smart",
-   "views": 24334,
-   "url": "https://x.com/Bober_smart/status/2129674157369540761",
-   "text": "A blueprint for spinning up a multi-agent Grok trading desk just surfaced online\n\nDrop one prompt into Grok Bot and watch it assemble a six-",
-   "repos": [],
-   "created_at": "2026-12-06T20:27:41.000Z",
-   "star": true
-  },
-  {
-   "account": "bober_smart",
-   "views": 23018,
-   "url": "https://x.com/Bober_smart/status/2129299118061392144",
-   "text": "This f*cking gold... Elon Musk\u2019s crew just dropped their entire Grok Bot playbook. 19 free guides\n\nThey break down how xAI employees build t",
-   "repos": [],
-   "created_at": "2026-12-05T19:37:24.000Z",
-   "star": true
-  },
-  {
-   "account": "bober_smart",
-   "views": 17972,
+   "views": 29628,
    "url": "https://x.com/Bober_smart/status/2130039129261969833",
    "text": "SPACEX JUST DROPPED A CATALOG OF PRE-BUILT GROK AGENTS\n\nCHOOSE THE ONE YOU NEED, HIT INSTALL, AND IT IMMEDIATELY JOINS YOUR WORKFLOW WITH IT",
    "repos": [],
@@ -141,17 +103,55 @@
    "star": true
   },
   {
-   "account": "cyrilxbt",
-   "views": 11128,
-   "url": "https://x.com/cyrilXBT/status/2129418078102679691",
-   "text": "ANTHROPIC JUST RELEASED 8 CLAUDE PROMPTS THAT REPLACE $60,000/MONTH WORTH OF WORK AT ZERO COST AND ONE OF THEM IS WHAT YOU DO FOR A LIVING\n\n",
+   "account": "bober_smart",
+   "views": 24805,
+   "url": "https://x.com/Bober_smart/status/2129674157369540761",
+   "text": "A blueprint for spinning up a multi-agent Grok trading desk just surfaced online\n\nDrop one prompt into Grok Bot and watch it assemble a six-",
    "repos": [],
-   "created_at": "2026-12-06T03:30:07.000Z",
+   "created_at": "2026-12-06T20:27:41.000Z",
+   "star": true
+  },
+  {
+   "account": "0xcodez",
+   "views": 17839,
+   "url": "https://x.com/0xCodez/status/2130409304356216931",
+   "text": "holy f*ck, Lauren Tan just shared 20 GitHub repos to build a Software Factory with GrokBot - from zero to a fully autonomous system that sav",
+   "repos": [],
+   "created_at": "2026-12-08T21:08:53.000Z",
+   "star": true
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 17788,
+   "url": "https://x.com/cyrilXBT/status/2130222098727776281",
+   "text": "send this post to whatever ai you hang out with (chatgpt, claude, gemini, etc.).\n\nthen drop in this prompt:\nread this post. using what you a",
+   "repos": [],
+   "created_at": "2026-12-08T08:45:00.000Z",
+   "star": true
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 11819,
+   "url": "https://x.com/cyrilXBT/status/2130244747898028514",
+   "text": "gemini 4 neon(high) paired with janestreet\u2019s socratic-tutor skill is the easiest shortcut to getting hooked on learning\n\nhttps://t.co/FSIB3v",
+   "repos": [
+    "https://github.com/janestreet/agent_skills/tree/master/socratic-tutor"
+   ],
+   "created_at": "2026-12-08T10:15:00.000Z",
+   "star": true
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 11441,
+   "url": "https://x.com/cyrilXBT/status/2130509983821267116",
+   "text": "https://t.co/xORpsSQCXx",
+   "repos": [],
+   "created_at": "2026-12-09T03:48:57.000Z",
    "star": true
   },
   {
    "account": "bober_smart",
-   "views": 10328,
+   "views": 11245,
    "url": "https://x.com/Bober_smart/status/2129940615114772904",
    "text": "This is getting way too easy. In a recent interview, Elon Musk shared a simple thought:\n\n\"With Grok Bot, one person can found a company. Any",
    "repos": [],
@@ -159,26 +159,26 @@
    "star": true
   },
   {
-   "account": "cyrilxbt",
-   "views": 9657,
-   "url": "https://x.com/cyrilXBT/status/2130222098727776281",
-   "text": "send this post to whatever ai you hang out with (chatgpt, claude, gemini, etc.).\n\nthen drop in this prompt:\nread this post. using what you a",
+   "account": "bober_smart",
+   "views": 10295,
+   "url": "https://x.com/Bober_smart/status/2130389957923463176",
+   "text": "Why Is Nobody Talking About This? Stop Trading Like a Loser and Build a 24/7 AI Desk\n\nClicking buttons by hand on crypto charts or predictio",
    "repos": [],
-   "created_at": "2026-12-08T08:45:00.000Z",
+   "created_at": "2026-12-08T19:52:01.000Z",
+   "star": true
+  },
+  {
+   "account": "0xcodez",
+   "views": 9866,
+   "url": "https://x.com/0xCodez/status/2130044964402856097",
+   "text": "f*ck, these 10 \u201cBest GrokBot Prompt Tips\u201d by Lauren Tan will forever change how you talk to AI agents.\n\nthis is f*cking gold.\n\ni\u2019m begging y",
+   "repos": [],
+   "created_at": "2026-12-07T21:01:08.000Z",
    "star": false
   },
   {
    "account": "cyrilxbt",
-   "views": 9631,
-   "url": "https://x.com/cyrilXBT/status/2129519977221050673",
-   "text": "this is pure f*cking GOLD\n\nhow to launch your first ai agent (end-to-end walkthrough)\n\nif i\u2019d had this last year, my first agent would\u2019ve be",
-   "repos": [],
-   "created_at": "2026-12-06T10:15:01.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 9286,
+   "views": 9676,
    "url": "https://x.com/cyrilXBT/status/2129902995525505142",
    "text": "THE CEO OF NVIDIA WAS ASKED WHICH COLLEGE DEGREE IS AI PROOF. HIS ANSWER: \"IT WON'T MATTER.\"\n\nHe didn't sugarcoat it.\n\nParents everywhere ar",
    "repos": [],
@@ -187,7 +187,7 @@
   },
   {
    "account": "cyrilxbt",
-   "views": 9084,
+   "views": 9357,
    "url": "https://x.com/cyrilXBT/status/2129825746583749088",
    "text": "Anthropic just yanked the Sonnet 5.6 and Opus 5.6 routing.\n\nWhen they start tearing down test routes, it\u2019s usually the tell that a launch is",
    "repos": [],
@@ -196,7 +196,7 @@
   },
   {
    "account": "cyrilxbt",
-   "views": 8428,
+   "views": 8681,
    "url": "https://x.com/cyrilXBT/status/2129799312318324857",
    "text": "EVERYONE PAYING $200 A MONTH FOR CLAUDE OR CHATGPT, EXPLAIN THIS TO ME.\n\nDeepSeek V4 is basically free.\n\nMiniMax M4 is dirt cheap.\n\nKimi K3.",
    "repos": [],
@@ -205,7 +205,7 @@
   },
   {
    "account": "cyrilxbt",
-   "views": 8111,
+   "views": 8369,
    "url": "https://x.com/cyrilXBT/status/2129863564743909415",
    "text": "SATOSHI PREPARED BITCOIN FOR A BROKEN HASH 16 YEARS AGO. BUT THAT'S NOT THE PART QUANTUM IS COMING FOR.\n\nIn 2010, someone asked Satoshi what",
    "repos": [],
@@ -214,7 +214,7 @@
   },
   {
    "account": "cyrilxbt",
-   "views": 7684,
+   "views": 7994,
    "url": "https://x.com/cyrilXBT/status/2129920137226846519",
    "text": "MOST AI TRADING BOTS BLOW UP FOR ONE REASON: THE SAME AGENT FINDS THE TRADE AND APPROVES IT.\n\nHere's a prompt that builds a full six agent t",
    "repos": [],
@@ -223,25 +223,43 @@
   },
   {
    "account": "cyrilxbt",
-   "views": 7452,
-   "url": "https://x.com/cyrilXBT/status/2129436924784108012",
-   "text": "I'VE USED EVERY MAJOR AI MODEL THIS MONTH. HERE'S MY HONEST RANKING. MOST PEOPLE HAVE IT WRONG.\n\n1. Gemini Neon\nThe best model right now. Ch",
+   "views": 7820,
+   "url": "https://x.com/cyrilXBT/status/2130545981704061122",
+   "text": "THE CEO OF ANTHROPIC WAS ASKED WHAT A KID FINISHING HIGH SCHOOL SHOULD DO RIGHT NOW.\n\nHe didn't sugarcoat it.\n\n\"AI can already do the job of",
    "repos": [],
-   "created_at": "2026-12-06T04:45:00.000Z",
+   "created_at": "2026-12-09T06:12:00.000Z",
    "star": false
   },
   {
    "account": "cyrilxbt",
-   "views": 6570,
-   "url": "https://x.com/cyrilXBT/status/2129486027639414809",
-   "text": "\ud83d\udea8 LEAK: Gemini 4 Ultra just showed up in Google's model discovery code  along with 3 more new Gemini 4 models!\n\n> Gemini 4 Ultra: a brand n",
+   "views": 7002,
+   "url": "https://x.com/cyrilXBT/status/2130188158088434125",
+   "text": "THIS PROMPT BUILDS A FULL AI TRADING DESK INSIDE GROK BOT.\n\nSIX AGENTS. ONE PASTE. DONE BEFORE YOUR COFFEE GETS COLD.\n\nAND THE AGENT THAT FI",
    "repos": [],
-   "created_at": "2026-12-06T08:00:07.000Z",
+   "created_at": "2026-12-08T06:30:08.000Z",
+   "star": false
+  },
+  {
+   "account": "bober_smart",
+   "views": 6899,
+   "url": "https://x.com/Bober_smart/status/2130293345490465166",
+   "text": "Only a select few know about this. Just let Grok Bot watch how you work for seven days and get ready for a total game-changer...\n\nIt tracks ",
+   "repos": [],
+   "created_at": "2026-12-08T13:28:07.000Z",
    "star": false
   },
   {
    "account": "cyrilxbt",
-   "views": 6000,
+   "views": 6281,
+   "url": "https://x.com/cyrilXBT/status/2130203259046613380",
+   "text": "5 coins I'm watching in this dip, and why.\n\nBitcoin just fell from $59.6K to $40.8K in four days.\n\nIts worst stretch since March 2020.\n\nNow ",
+   "repos": [],
+   "created_at": "2026-12-08T07:30:08.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 6194,
    "url": "https://x.com/cyrilXBT/status/2129844616585527674",
    "text": "\ud83d\udea8 Google DeepMind just used AI to turn nearly 28,000 published math papers into machine checked proofs\n\nand it's finding problems humans mi",
    "repos": [],
@@ -250,7 +268,7 @@
   },
   {
    "account": "cyrilxbt",
-   "views": 5927,
+   "views": 6066,
    "url": "https://x.com/cyrilXBT/status/2129776663785558278",
    "text": "A MODEL USING ONLY 2.5B PARAMETERS AT A TIME JUST BEAT ONE TWICE ITS SIZE. AND IT RUNS ON A PHONE.\n\nIt's called MiniCPM5.\n\n15 billion parame",
    "repos": [],
@@ -259,20 +277,38 @@
   },
   {
    "account": "cyrilxbt",
-   "views": 5870,
-   "url": "https://x.com/cyrilXBT/status/2129501142468173921",
-   "text": "$BTC just crashed to its lowest level since January 2024.\n\nIt hit $40.7K today. Now sitting around $43K.\n\nThat's down 33% in 4 days.\n\nOver $",
+   "views": 6049,
+   "url": "https://x.com/cyrilXBT/status/2130263640549024193",
+   "text": "If Neon is already this impressive, it\u2019s hard to fathom what Krypton will look like. Google might be able to wipe Anthropic off the map all ",
    "repos": [],
-   "created_at": "2026-12-06T09:00:11.000Z",
+   "created_at": "2026-12-08T11:30:04.000Z",
    "star": false
   },
   {
-   "account": "0xcodez",
-   "views": 5616,
-   "url": "https://x.com/0xCodez/status/2130044964402856097",
-   "text": "f*ck, these 10 \u201cBest GrokBot Prompt Tips\u201d by Lauren Tan will forever change how you talk to AI agents.\n\nthis is f*cking gold.\n\ni\u2019m begging y",
+   "account": "cyrilxbt",
+   "views": 5589,
+   "url": "https://x.com/cyrilXBT/status/2130161700272009271",
+   "text": "\ud83d\udea8  GOOGLE JUST QUIETLY MADE BUILDING WITH GEMINI A LOT CHEAPER. MOST PEOPLE WILL MISS IT.\n\nGemini's team just shipped a caching update:\n\nCa",
    "repos": [],
-   "created_at": "2026-12-07T21:01:08.000Z",
+   "created_at": "2026-12-08T04:45:00.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 5499,
+   "url": "https://x.com/cyrilXBT/status/2130142867725357263",
+   "text": "ANTHROPIC IS TESTING A FEATURE THAT PICKS THE CLAUDE MODEL FOR YOU. MOST USERS WILL NEVER CHOOSE A MODEL AGAIN.\n\nIt's called Auto.\n\nSpotted ",
+   "repos": [],
+   "created_at": "2026-12-08T03:30:10.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 5170,
+   "url": "https://x.com/cyrilXBT/status/2130577942296375493",
+   "text": "Anthropic's CEO was asked what a kid finishing high school should do right now\n\nhe didn't sugarcoat it\n\n\"AI can already do the work of a jun",
+   "repos": [],
+   "created_at": "2026-12-09T08:19:00.000Z",
    "star": false
   }
  ]
