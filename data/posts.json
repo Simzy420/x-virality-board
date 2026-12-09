@@ -303,7 +303,7 @@
   "text": "What if Warren Buffett, Charlie Munger and Ben Graham argued over every stock before you bought it?\n\nThat's ai-hedge-fund. 65K GitHub stars, MIT.\n\n1. 5 AI investor agents: Buffett, Munger, Graham, Lynch, Druckenmiller\n2. Each reads the fundamentals and votes bullish, neutral or bearish\n3. Paper trade with fake money on real market days, or backtest vs a benchmark\n\nIt never places real trades. Bring your own keys: a model (Claude, GPT, Grok, DeepSeek) plus market data.\n\ngithub.com/virattt/ai-hedge-fund",
   "video": "assets/2026-12-09.mp4",
   "poster": "assets/2026-12-09-poster.png",
-  "status": "scheduled",
+  "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
  }
