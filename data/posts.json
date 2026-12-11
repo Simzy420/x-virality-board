@@ -317,5 +317,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-11",
+  "repo": "bytedance/deer-flow",
+  "stars": 86371,
+  "text": "Stop making one chatbot do a job that needs a whole team.\n\nByteDance open-sourced DeerFlow for exactly that. Give it a big task that could take minutes or hours, and a lead agent plans it, spins up sub-agents for the pieces and merges what they bring back. Research reports, dashboards, slide decks, code: the community pushed it way past plain research.\n\nUnder the hood it ships with sandboxes, long-term memory, skills, MCP tools and browser control, so the agents can actually run code and work with files.\n\n86K GitHub stars and MIT licensed. You bring your own model API key.\n\ngithub.com/bytedance/deer-flow",
+  "video": "assets/2026-12-11.mp4",
+  "poster": "assets/2026-12-11-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
