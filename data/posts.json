@@ -328,5 +328,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-12",
+  "repo": "karpathy/nanochat",
+  "stars": 61273,
+  "text": "Training GPT-2 cost about $43,000 in 2019.\n\nKarpathy's nanochat now beats it in under 2 hours on one rented 8xH100 node. That's well under $100 of GPU time.\n\nOne script runs the whole thing: tokenizer, pretraining, finetuning, eval. Then you chat with a model you built from scratch.\n\nIt's tiny (Karpathy compares talking to it to talking to a kindergartener), but every piece is yours and the code is small enough to actually read.\n\n61K GitHub stars. MIT.\n\ngithub.com/karpathy/nanochat",
+  "video": "assets/2026-12-12.mp4",
+  "poster": "assets/2026-12-12-poster.png",
+  "status": "scheduled",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
