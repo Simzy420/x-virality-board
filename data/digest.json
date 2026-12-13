@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "handle": "Big_Brain_Ape",
  "watchlist": [
   "thegreatest_sv",
@@ -10,323 +10,179 @@
   "0xcodez"
  ],
  "recommended_time": "7:30 AM Boise (MT)",
- "notes": "Watchlist meta: trading agents (bober_smart 556K, rohonchain 69K), software-factory setups (0xcodez 105K/69K), Claude Code settings + agent swarms (cyrilxbt). Today: bold-stat hook on karpathy/nanochat (GPT-2 for <$100).",
+ "notes": "Unsloth: run + fine-tune LLMs locally (up to 2x faster, up to 70% less VRAM). Watchlist hits dominated by GPT-6.3 Astra prompt/trading-agent posts (rohonchain 581K, 0xcodez 501K).",
  "hits": [
   {
-   "account": "bober_smart",
-   "views": 556080,
-   "url": "https://x.com/Bober_smart/status/2131475264974524416",
-   "text": "I still don't understand why everyone isn't doing this yet\n\nPut $40 in Grok Bot before sleep. Woke up with $1,328\n\n6 hours, 30 orders, 21 profitable\n\nPicked zero tokens myself. It checked 1,938 new memecoins and skipped 1,817\n\n145 tracking streams, 6 modules, one role each:\n\n1. Dev wallet. Checks for dumps or past rugs\n2. Liquidity. Confirms LP is burned, not pullable\n3. Holders. Tracks growth rat",
-   "repos": [],
-   "created_at": "2026-12-11T19:44:38.000Z",
-   "star": true
-  },
-  {
-   "account": "bober_smart",
-   "views": 113317,
-   "url": "https://x.com/Bober_smart/status/2131126255940702453",
-   "text": "Lex Fridman and OpenClaw's creator discuss how Al could completely transform social media\n\nImagine making $4,000+/month from an influencer you created yourself\n\nYou can already build your own, grow an audience and monetise its content\n\nGet started \u2192 https://t.co/EyRi69tyel https://t.co/Swg9GGZ4QN",
-   "repos": [],
-   "created_at": "2026-12-10T20:37:48.000Z",
-   "star": true
-  },
-  {
-   "account": "0xcodez",
-   "views": 104801,
-   "url": "https://x.com/0xCodez/status/2131520423246311772",
-   "text": "holy f*ck, Theo just revealed his T3 Code - Software Factory setup, powered by new GPT-6.3 Astra\n\nthis is f*cking gold\n\nsend these 6 images to your T3 Code thread and ask Astra to build the same factory\n\nhere's the full guide:\n\n\u2022 step 1 \u2192 talk to ONE thread:\n\nyou don't manage 10 agents. you brief one conductor thread\n\neverything else gets delegated\n\n\u2192 desktop - where you write the brief\n\u2192 phone - ",
-   "repos": [],
-   "created_at": "2026-12-11T22:44:05.000Z",
-   "star": true
-  },
-  {
    "account": "rohonchain",
-   "views": 95545,
-   "url": "https://x.com/RohOnChain/status/2130725280687980836",
-   "text": "if you're a Trader &amp; want to make HUGE money with AI in 2027\n\ni wrote a 8-page paper on EXACTLY how to turn Grok Bot into a TRADING BOT that finds profitable strategies 24/7\n\ni am begging you, send this tweet to your Grok Bot &amp; it instantly builds a AI trading team: https://t.co/4B7dfsMT4I https://t.co/9IzVNPaz2b",
+   "views": 581245,
+   "url": "https://x.com/RohOnChain/status/2131731044215013816",
+   "text": "GPT-6.3 Astra is literally the trading AGI.\n\nIt is the most dangerous AI model right now.\n\nThat can discover new profitable trading strategies for you 24/7.\n\nIf you set it up correctly, you gain your autonomous personal hedge fund. https://t.co/xlAxWZF2U7",
    "repos": [],
-   "created_at": "2026-12-09T18:04:28.000Z",
+   "created_at": "2026-12-12T12:41:01.000Z",
    "star": true
   },
   {
    "account": "0xcodez",
-   "views": 69357,
-   "url": "https://x.com/0xCodez/status/2131090266337755203",
-   "text": "holy f*ck, Lauren Tan just broke down how to actually build a Software Factory with GrokBot agents\n\nthis is f*cking gold\n\nsend this video and infographic to your Grok Bot and ask it to build the same factory\n\nhere's the full guide:\n\n\u2022 step 1 \u2192 kill the magic word:\n\n\"software factory\" is a weasel word. sounds like something you have to buy\n\nit's not. a factory is just a trigger + a loop\n\n\u2192 trigger ",
-   "repos": [],
-   "created_at": "2026-12-10T18:14:47.000Z",
-   "star": true
-  },
-  {
-   "account": "rohonchain",
-   "views": 68744,
-   "url": "https://x.com/RohOnChain/status/2131407831517831272",
-   "text": "SOMEONE LEAKED THE PROMPT FOR CREATING 24/7 TRADING AGENTS. YOU PASTE IT INTO CLAUDE CODE &amp; IT SETS UP THE BOT WHILE YOU GRAB A COFFEE\n\nNo coding. Just paste. A single prompt does it all:\n\nTime needed: 2 minutes\nActions: copy and paste into Claude Fable 5.2\n\nThe mistake that https://t.co/dEquIu78wG https://t.co/RbeJ8413OS",
-   "repos": [],
-   "created_at": "2026-12-11T15:16:41.000Z",
-   "star": true
-  },
-  {
-   "account": "thegreatest_sv",
-   "views": 48473,
-   "url": "https://x.com/thegreatest_sv/status/2131093059144483153",
-   "text": "[Article] AI characters are the side hustle of 2027. 1M views could be worth $10,000, and here's how to start  | https://t.co/xVGFfqGOUb",
-   "repos": [],
-   "created_at": "2026-12-10T18:25:53.000Z",
-   "star": true
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 40471,
-   "url": "https://x.com/cyrilXBT/status/2130680399370289238",
-   "text": "$BTC just reclaimed $50K.\n\n5 hours before the Fed decision.\n\nHere's what's actually going on, and how I'm reading it:\n\nWhere we are:\n\nBTC is around $50.4K, up about 8% in 24 hours.\n\nIt bottomed near $40.8K on Saturday.\n\nThat's a 23% bounce in four days.\n\nWhat's driving it:\n\nETF money is coming back. $632M flowed in over two sessions.\n\nThe quantum scare is fading as developers push ahead on post qu",
-   "repos": [],
-   "created_at": "2026-12-09T15:06:07.000Z",
-   "star": true
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 35442,
-   "url": "https://x.com/cyrilXBT/status/2130886481145377091",
-   "text": "i can't comprehend why people run claude code on default settings\n\none settings change and every model gets its own job:\n\n\u2192 opus plans every task and advises when stuck\n\u2192 sonnet 5.5 writes the actual code\n\u2192 haiku handles every file search\n\u2192 a critic agent tries to break your diff before you merge\n\nOpus thinks. The cheap models grind.\n\npaste this into claude code \ud83d\udc47\n\nAdd this to ~/.claude/settings.",
-   "repos": [],
-   "created_at": "2026-12-10T04:45:01.000Z",
-   "star": true
-  },
-  {
-   "account": "0xcodez",
-   "views": 29992,
+   "views": 501369,
    "url": "https://x.com/0xCodez/status/2131667061084446925",
-   "text": "[Article] GPT-6.3 Astra - how to get 101% of the best OpenAI model ( full prompting course)  | GPT-6.3 Astra is the best model OpenAI has shipped, and most people are prompting it like 6.2\n\n- old AGENTS.md rules make it worse\n- Persistent mode burns limits if \"done\" isn't measurable\n\ni wrote the full prompting guide, to get 101% of GPT 6.3 Astra: https://t.co/cZGFOxoQ91",
+   "text": "GPT-6.3 Astra is the best model OpenAI has shipped, and most people are prompting it like 6.2\n\n- old AGENTS.md rules make it worse\n- Persistent mode burns limits if \"done\" isn't measurable\n\ni wrote the full prompting guide, to get 101% of GPT 6.3 Astra: https://t.co/cZGFOxoQ91",
    "repos": [],
    "created_at": "2026-12-12T08:26:46.000Z",
    "star": true
   },
   {
-   "account": "bober_smart",
-   "views": 24408,
-   "url": "https://x.com/Bober_smart/status/2131108615951954231",
-   "text": "A former member of Elon Musk's team just exposed the exact system prompt to spin up an autonomous hedge fund inside Grok Bot\n\nDrop this single prompt into Grok Bot and deploy a 6-agent trading desk on autopilot\n\nStop paying $4,000 for overhyped AI trading courses\n\nAll you need is this prompt and Grok Bot\nZero coding required. One paste architectures the entire desk\n\nSetup time: 60 seconds\nStep 1: ",
-   "repos": [],
-   "created_at": "2026-12-10T19:27:42.000Z",
-   "star": true
-  },
-  {
    "account": "rohonchain",
-   "views": 24007,
-   "url": "https://x.com/RohOnChain/status/2131013977073447348",
-   "text": "if you're serious about making money with AI, follow this account https://t.co/CkWo8uebcX",
+   "views": 125879,
+   "url": "https://x.com/RohOnChain/status/2131795207658336647",
+   "text": "GPT-6.3 Astra builds the MOST powerful trading agents\n\ni think we just arrived at trading AGI\n\ni wrote a 6-page research paper on exactly how to find profitable strategies 24/7 with Astra, along with the COMPLETE CODEBASE in RUST\n\nhere is how you set it up:\n\n1. the 4 mispricing https://t.co/RMlape1Kof https://t.co/U6OBwAcyMr",
    "repos": [],
-   "created_at": "2026-12-10T13:11:39.000Z",
-   "star": true
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 18584,
-   "url": "https://x.com/cyrilXBT/status/2130965804439179567",
-   "text": "this is pure f*cking golddd\n\nhow to build your first ai agent (end-to-end walkthrough)\n\nif i\u2019d had this in my hands a year ago, i would\u2019ve shipped my first agent in a day instead of losing two weeks to trial and error\n\nin the right hands, this changes the entire playing field: https://t.co/xbYltTycQj https://t.co/cGVMWllCnE",
-   "repos": [],
-   "created_at": "2026-12-10T10:00:13.000Z",
-   "star": true
-  },
-  {
-   "account": "rohonchain",
-   "views": 13956,
-   "url": "https://x.com/RohOnChain/status/2131075031681884497",
-   "text": "if you want to make your first MILLION in 2027, read this word by word!!!!\n\nYC, a16z, Sequoia &amp; other TOP VCs published the EXACT startups they want to FUND next\n\ni made AI read every report like a VC Partner &amp; pull out the 10 ideas they're betting on\n\nif i were starting from https://t.co/aftFWImzHF",
-   "repos": [],
-   "created_at": "2026-12-10T17:14:15.000Z",
+   "created_at": "2026-12-12T16:55:59.000Z",
    "star": true
   },
   {
    "account": "thegreatest_sv",
-   "views": 9779,
-   "url": "https://x.com/thegreatest_sv/status/2131363558038368473",
-   "text": "Anthropic has recently dropped an entire second brain setup for Claude. Most people haven\u2019t even noticed what happened\n\nYou can install these plugins directly in Claude and turn it into a personal work assistant aka second brain\n\nThe productivity plugin can:\n\n- organize tasks and https://t.co/O98gU23P60 https://t.co/Z2EubA3yZo",
+   "views": 64849,
+   "url": "https://x.com/thegreatest_sv/status/2131093059144483153",
+   "text": "holy f*ck, Theo just revealed his T3 Code - Software Factory setup, powered by new GPT-6.3 Astra\n\nthis is f*cking gold\n\nsend these 6 images to your T3 Code thread and ask Astra to build the same factory\n\nhere's the full guide:\n\n\u2022 step 1 \u2192 talk to ONE thread:\n\nyou don't manage 10 agents. you brief one conductor thread\n\neverything else gets delegated\n\n\u2192 desktop - where you write the brief\n\u2192 phone - ",
    "repos": [],
-   "created_at": "2026-12-11T12:20:45.000Z",
-   "star": false
-  },
-  {
-   "account": "bober_smart",
-   "views": 9710,
-   "url": "https://x.com/Bober_smart/status/2131386876141383972",
-   "text": "THE PERSON WHO DROPPED THIS DOESN'T CARE AT ALL\n\nSOMEONE WIRED UP 400 AI AGENTS TO OPERATE A SOLO TRADING FLOOR\n\nI assumed it was just another overhyped tech demo until I looked under the hood\n\nOne agent monitors market movements\n\nAnother spots high-probability entries\n\nAnother digests breaking news and social mood\n\nAnother watches big wallets and blockchain flows\n\nAnother controls position sizing",
-   "repos": [],
-   "created_at": "2026-12-11T13:53:25.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 7421,
-   "url": "https://x.com/cyrilXBT/status/2131229233548800468",
-   "text": "Sam Altman, OpenAI\u2019s CEO, says it plainly: you don\u2019t need to \u201cwrite prompts\u201d anymore.\n\nIn 38 minutes, he walks through using ChatGPT in a way that\u2019s miles beyond how most people touch it.\n\nIt\u2019s a session he delivered for Stanford students and a friend dropped the recording in my inbox last night.\n\nBy the end, it hit me: I\u2019d been tapping maybe 15% of what this thing can actually do.\n\nDo yourself a ",
-   "repos": [],
-   "created_at": "2026-12-11T03:27:00.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 7356,
-   "url": "https://x.com/cyrilXBT/status/2130648932166566133",
-   "text": "YOUR MAC IS PROBABLY SLOWER THAN IT SHOULD BE. AND YOU DON'T NEED A GENIUS BAR APPOINTMENT TO FIND OUT WHY.\n\nAn AI coding agent can diagnose your actual Mac, not a random \"speed up your Mac\" list from 2019.\n\nIt can check:\n\n\u2022 Memory pressure and swap\n\u2022 Battery health and thermals\n\u2022 Wi-Fi quality and DNS speed\n\u2022 Safari and Chrome memory hogs\n\u2022 Hidden login items and background apps\n\u2022 Storage eaten b",
-   "repos": [],
-   "created_at": "2026-12-09T13:01:05.000Z",
-   "star": false
+   "created_at": "2026-12-10T18:25:53.000Z",
+   "star": true
   },
   {
    "account": "0xcodez",
-   "views": 7253,
-   "url": "https://x.com/0xCodez/status/2131485385590993100",
-   "text": "f*ck, it's finally uncensored \ud83e\udeea\n\nhttps://t.co/9PPMVlBJhH\n\ngoodbye Anthropic, Google &amp; OpenAI",
-   "repos": [
-    "0xCodez/all-uncensored-ai"
-   ],
-   "created_at": "2026-12-11T20:24:51.000Z",
-   "star": false
+   "views": 33676,
+   "url": "https://x.com/0xCodez/status/2131880605067759962",
+   "text": "im begging you to send these 5 prompts from OpenAI engineers to your GPT-6.3 Astra\n\nthis is f*cking game-changing \n\nit will turn your GPT-6.3 into the best coding tool ever, from motion studio to overnight software factory https://t.co/pY8bkEPCpP https://t.co/3k1ZE6HiJN",
+   "repos": [],
+   "created_at": "2026-12-12T22:35:19.000Z",
+   "star": true
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 30277,
+   "url": "https://x.com/cyrilXBT/status/2131656550335066303",
+   "text": "RIP Harvard, Stanford &amp; MIT  \ud83d\udc94 \ud83d\udc80\n\nhttps://t.co/DPKnFGZRac\n\nan entire computer science degree  zero tuition, totally free",
+   "repos": [],
+   "created_at": "2026-12-12T07:45:00.000Z",
+   "star": true
   },
   {
    "account": "bober_smart",
-   "views": 6862,
-   "url": "https://x.com/Bober_smart/status/2130747858974294347",
-   "text": "This is the most useful thing on the internet right now\n\nDon\u2019t want to waste hours figuring out how to get your life together? Try this shortcut\n\nDrop this article into ChatGPT along with the following prompt:\n\n\"Using everything you already know about me, give me 10 concrete ways I can apply the lessons from this article to my life starting right now. Be completely unfiltered and actionable\"",
+   "views": 18468,
+   "url": "https://x.com/Bober_smart/status/2131834286290432495",
+   "text": "AI is coming for engineering firms' jobs in 2027, and it\u2019s not holding back\n\nIn only 4.5 hours, six agents powered by Claude Opus 5.5 engineered the full MEP and fire systems for an eight-story office building, covering HVAC, plumbing, electrical, and fire safety\n\nFive agents https://t.co/in6smoIGmW https://t.co/8WBUugH9oj",
    "repos": [],
-   "created_at": "2026-12-09T19:34:11.000Z",
-   "star": false
+   "created_at": "2026-12-12T19:31:16.000Z",
+   "star": true
+  },
+  {
+   "account": "bober_smart",
+   "views": 11100,
+   "url": "https://x.com/Bober_smart/status/2131739168204058674",
+   "text": "THIS ONE PROMPT BUILDS YOUR FIRST AI AGENT IN CLAUDE CODE\n\nZero coding. Just copy and paste. A single prompt handles the entire build:\n\nTime required: 15 minutes\nYour only job: Copy and paste it into Claude Code\n\nThe trap almost everyone falls into: endlessly binging agent https://t.co/gqn11TPBY9 https://t.co/8WBUugH9oj",
+   "repos": [],
+   "created_at": "2026-12-12T13:13:18.000Z",
+   "star": true
   },
   {
    "account": "cyrilxbt",
-   "views": 6721,
-   "url": "https://x.com/cyrilXBT/status/2131339461044936948",
-   "text": "hell yeah! 6 months of claude ultra for free\n\nhttps://t.co/CbeYrR3iX3\n\nand students, listen up: gemini ai pro is free for a full year (any level)\n\nhttps://t.co/ggIMIhYoUW\n\nbookmark this before it disappears",
-   "repos": [],
-   "created_at": "2026-12-11T10:45:00.000Z",
-   "star": false
-  },
-  {
-   "account": "0xcodez",
-   "views": 6558,
-   "url": "https://x.com/0xCodez/status/2130808097614504139",
-   "text": "holy f*ck, you can now run a full AI media empire with 6 GROK BOT and 20 free GitHub repos\n\nthis is f*cking brilliant\n\nresearch \u2192 scripts \u2192 thumbnails \u2192 video \u2192 shorts & posting \u2192 while you only tap \"yes\"\n\n20 github repos to build a GrokBot media empire:\n\nFIND THE STORIES \u00b7 Researchy\n\n01. Firecrawl \u2192 turns any website into clean markdown your Bot can read\nhttps://t.co/6K594aEQas\n\n02. RSSHub \u2192 RSS ",
-   "repos": [],
-   "created_at": "2026-12-09T23:33:33.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 6487,
-   "url": "https://x.com/cyrilXBT/status/2131103537325392200",
-   "text": "$BTC is down 7% today.\n\nBut under the surface, something interesting is happening.\n\nHere's what most people are missing:\n\n1. Big money is buying while price falls\n\nSpot Bitcoin ETFs took in $809M over the last three days.\n\nPrice still dropped from $51K to $47.3K.\n\nWhen institutions buy and price falls anyway, it means someone else is selling into them.\n\nThat's how bottoms usually get built.\n\nSlowl",
-   "repos": [],
-   "created_at": "2026-12-10T19:07:31.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 6200,
-   "url": "https://x.com/cyrilXBT/status/2131275298222317767",
-   "text": "MY HONEST TAKE: AGENT SWARMS ARE THE MOST UNDERRATED AI SKILL OF 2026.\n\nNot because they're fancy.\n\nBecause of what they replace.\n\n\u2192 Researching 10 competitors: an afternoon becomes minutes\n\u2192 Reviewing every file in a pull request: one at a time becomes all at once\n\u2192 Turning 1 podcast into 15 posts: one long session becomes one run\n\u2192 Auditing 20 pages of your website for SEO: every page checked in",
-   "repos": [],
-   "created_at": "2026-12-11T06:30:02.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 6139,
-   "url": "https://x.com/cyrilXBT/status/2130686763156799836",
-   "text": "[Article] A 2.5B Model Caught a Lying CEO. Then It Solved an Olympiad Proof. | https://t.co/9kYxkAmHQt",
-   "repos": [],
-   "created_at": "2026-12-09T15:31:25.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 6115,
-   "url": "https://x.com/cyrilXBT/status/2130863830880428094",
-   "text": "IN 2 YEARS, \"I DON'T USE AI\" WILL SOUND EXACTLY LIKE \"I DON'T USE EMAIL\" DID IN 2010.\n\nNobody will say it out loud.\n\nThey'll just quietly stop getting hired.\n\nHere's what most people get wrong.\n\nThey think the risk is AI taking their job.\n\nIt's not.\n\nThe risk is the person next to them who does 3 days of work before lunch.\n\nSame title.\n\nSame salary.\n\nCompletely different output.\n\nAnd every manager",
-   "repos": [],
-   "created_at": "2026-12-10T03:15:01.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 5850,
-   "url": "https://x.com/cyrilXBT/status/2130912910272839872",
-   "text": "STOP LEARNING PROMPT ENGINEERING. THE SKILL THAT ACTUALLY PAYS IS KNOWING WHEN AI IS WRONG.\n\nEvery model can write.\n\nEvery model can code.\n\nEvery model can make a deck in 30 seconds.\n\nThat's not rare anymore.\n\nWhat's rare is the person who reads the output and says:\n\n\"This number is off.\"\n\n\"This argument skips a step.\"\n\n\"This sounds right but isn't.\"\n\nAI made producing work cheap.\n\nIt made judging",
-   "repos": [],
-   "created_at": "2026-12-10T06:30:02.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 5844,
-   "url": "https://x.com/cyrilXBT/status/2130936062092751335",
-   "text": "This morning I laid out 3 scenarios for the Fed and $BTC\n\nHere's what actually happened:\n\nThe Fed hiked 25 basis points to 4.00% to 4.25%.\n\nUnanimous, 12 to 0.\n\nAnd it projected two MORE hikes in 2027.\n\nOn paper, that's Scenario 2, the bearish one.\n\nBitcoin dipped to around $49.2K right on cue.\n\nThen Warsh said inflation pressures aren't getting worse.\n\nAnd BTC ripped right back above $50K.\n\nThat'",
-   "repos": [],
-   "created_at": "2026-12-10T08:02:02.000Z",
-   "star": false
-  },
-  {
-   "account": "rohonchain",
-   "views": 5700,
-   "url": "https://x.com/RohOnChain/status/2130677710930489673",
-   "text": "AI TRADERS: YOUR AGENT CHASES 0.1% EDGES. THIS ONE IS 5X.\n\nTHE COST OF SEEDANCE 2.5, SIDE BY SIDE:\n\n10-SECOND CLIP\n- WIVY: $0.40\n- FAL: $2.15\n\n100 CLIPS OF 10 SECONDS\n- WIVY: $40\n- FAL: $215\n\nSAME MODEL. ABOUT 5X THE PRICE ON FAL.\n\nNO SUBSCRIPTION ON @Wivyai. RUN THE WHOLE BATCH https://t.co/30Vrg4P0FF",
-   "repos": [],
-   "created_at": "2026-12-09T14:55:27.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 5666,
-   "url": "https://x.com/cyrilXBT/status/2131226234751426950",
-   "text": "\ud83d\udea8 TWO MYSTERY CLAUDE MODELS JUST SHOWED UP IN CURSOR.\n\n\"claude-nougat\"\n\n\"claude-fruitcake\"\n\nNo announcement. No docs. Just codenames.\n\nOne of them is very likely Opus 5.6.\n\nLeakers have been saying it drops before December 19.\n\nDevelopers have been reporting a smarter \"5.5\" in Claude Code for two weeks.\n\nNow codenames are appearing in third-party tools.\n\nThat's usually the last step before launch",
-   "repos": [],
-   "created_at": "2026-12-11T03:15:05.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 5609,
-   "url": "https://x.com/cyrilXBT/status/2131017021391298813",
-   "text": "learn anything for FREE!\n\nhttps://t.co/WjIaf6VVoh",
-   "repos": [],
-   "created_at": "2026-12-10T13:23:44.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 5495,
-   "url": "https://x.com/cyrilXBT/status/2131316814445740270",
-   "text": "THE AGENT SETUP I WISH SOMEONE HAD HANDED ME A YEAR AGO.\n\n4 roles. That's all you need.\n\nORCHESTRATOR\nSplits the job. Never does the work itself.\n\nWORKERS\nEach one does ONE piece. All at the same time. They never talk to each other.\n\nVERIFIER\nChecks every result. Rejects anything without a source. Never fixes anything.\n\nSCRIBE\nWrites down what went wrong so it never happens twice.\n\nSmart model at ",
-   "repos": [],
-   "created_at": "2026-12-11T09:15:01.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 5437,
-   "url": "https://x.com/cyrilXBT/status/2131452566299087166",
-   "text": "I don\u2019t think any other businesses of mine will make me as much money crypto has made me. \n\nThe power of trading internet coins is insane",
-   "repos": [],
-   "created_at": "2026-12-11T18:14:26.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 5275,
+   "views": 9740,
    "url": "https://x.com/cyrilXBT/status/2131679205868093602",
-   "text": "\ud83d\udea8 BREAKING: passport details for vitalik buterin, bill gates, and sam altman reportedly surfaced in a massive leak tied to 5 million travel records across six countries\u2019 border systems.\n\nthe security researcher who stumbled onto it described it as \u201cgod mode at the border\u201d: no login, and access so broad he could even approve visas.\n\nethiopia\u2019s platform reportedly contained 1.3 million+ visa applic",
+   "text": "\ud83d\udea8 BREAKING: passport details for vitalik buterin, bill gates, and sam altman reportedly surfaced in a massive leak tied to 5 million travel records across six countries\u2019 border systems.\n\nthe security researcher who stumbled onto it described it as \u201cgod mode at the border\u201d: no https://t.co/dA8lmN0LpK",
    "repos": [],
    "created_at": "2026-12-12T09:15:02.000Z",
    "star": false
   },
   {
    "account": "cyrilxbt",
-   "views": 5208,
+   "views": 9489,
+   "url": "https://x.com/cyrilXBT/status/2132018958744392011",
+   "text": "\ud83d\udea8 SOMEONE LEAKED THE PROMPT THAT BUILDS A FULL TRADING AGENT INSIDE CLAUDE CODE\n\nYou paste it. Claude builds the bot while you grab a coffee.\n\nNo coding. One prompt. 60 seconds.\n\nHere's why most trading bots blow up:\n\nThey run one strategy in every market.\n\nBut a quiet Tuesday https://t.co/472r68ToBe https://t.co/cGVMWllCnE",
+   "repos": [],
+   "created_at": "2026-12-13T07:45:05.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 9262,
+   "url": "https://x.com/cyrilXBT/status/2131705676707889543",
+   "text": "Holy f**king hell Google Images who?\n\nhttps://t.co/fmWpPzB65n\n\nUNCENSORED reverse image search.\n\nPulls exact face matches, original sources, and duplicates that Google won\u2019t show you.\n\nBookmark it.",
+   "repos": [],
+   "created_at": "2026-12-12T11:00:13.000Z",
+   "star": false
+  },
+  {
+   "account": "thegreatest_sv",
+   "views": 9165,
+   "url": "https://x.com/thegreatest_sv/status/2131733053785423945",
+   "text": "Anthropic engineering team just revealed how to keep claude working for hours without constantly babysitting it.\n\nit's called an agentic harness and some of the most useful tricks are buried in their blogs.\n\nhere are 8 worth stealing right now:\n\n-&gt; /goal\n\ninstead of typing https://t.co/PYY2kR0NND https://t.co/Z2EubA3yZo",
+   "repos": [],
+   "created_at": "2026-12-12T12:49:00.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 9011,
    "url": "https://x.com/cyrilXBT/status/2131585086701420583",
    "text": "his is pure f*cking golddd\n\nhow to build your first ai agent (end-to-end walkthrough)\n\nif i\u2019d had this in my hands a year ago, i would\u2019ve shipped my first agent in a day instead of losing two weeks to trial and error\n\nin the right hands, this changes the entire playing field https://t.co/uRwyT0MPvc https://t.co/cGVMWllCnE",
    "repos": [],
    "created_at": "2026-12-12T03:01:02.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 8663,
+   "url": "https://x.com/cyrilXBT/status/2131949983096266969",
+   "text": "10 Free Uncensored AI models that ACTUALLY work \n\n1. DeepSeek V4.1 Flash Uncensored\nhttps://t.co/vnIy6yynyy\n\n2.GLM-5.3 Uncensored\nhttps://t.co/QNt51Lh7EK\n\n3. Qwen3.8 27B Uncensored\nhttps://t.co/w2iilpF0D6\n\n4. GLM-5.3 Flash Uncensored\nhttps://t.co/LQS3JBPFsQ\n\n5. Venice Uncensored",
+   "repos": [],
+   "created_at": "2026-12-13T03:11:00.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 6932,
+   "url": "https://x.com/cyrilXBT/status/2131971877195186653",
+   "text": "THIS IS PURE GOLD.\n\nThere are GitHub repositories that can save you weeks of work, and very few people are taking advantage of them.\n\nAnthropic and other developers have published hundreds of free agents, skills, and plugins that you can use in your projects.\n\nHere are 5 https://t.co/njf3qrV3JU",
+   "repos": [],
+   "created_at": "2026-12-13T04:38:00.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 6594,
+   "url": "https://x.com/cyrilXBT/status/2132003863461064897",
+   "text": "Where the model race stands in the wake of GPT 6.3 Astra\u2019s debut https://t.co/n4pLzRtJ2T",
+   "repos": [],
+   "created_at": "2026-12-13T06:45:06.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 6406,
+   "url": "https://x.com/cyrilXBT/status/2131724544172081220",
+   "text": "\ud83d\udea8Nvidia ceo jensen huang presses the case for open models in front of the u.s. senate\n\nif america wants to keep innovating without handcuffs, we need open models.\n\nthat\u2019s why nvidia has poured so much support into openness\u2014backing startups and putting tens of billions of our own https://t.co/aLPrZO1pCP",
+   "repos": [],
+   "created_at": "2026-12-12T12:15:11.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 6281,
+   "url": "https://x.com/cyrilXBT/status/2131607480979599398",
+   "text": "gemini 4 neon(high) paired with janestreet\u2019s socratic-tutor skill is the easiest shortcut to getting hooked on learning\n\nhttps://t.co/FSIB3v8ppY",
+   "repos": [
+    "janestreet/agent_skills"
+   ],
+   "created_at": "2026-12-12T04:30:01.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 6004,
+   "url": "https://x.com/cyrilXBT/status/2131637683286159707",
+   "text": "HOLY SH*T\u2026 every uncensored AI model on the internet, in one place.\n\nhttps://t.co/aH9tmDWWMX\n\nTotally free ($0). All-in-one hub.\n\nBookmark it now. You\u2019ll thank me later.",
+   "repos": [],
+   "created_at": "2026-12-12T06:30:02.000Z",
    "star": false
   }
  ]

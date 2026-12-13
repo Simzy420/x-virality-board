@@ -339,5 +339,16 @@
   "status": "scheduled",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-13",
+  "repo": "unslothai/unsloth",
+  "stars": 83770,
+  "text": "Same GPU. Same model. One fine-tune eats all your VRAM, the other uses up to 70% less and trains up to 2x faster.\n\nThe difference is Unsloth. Same accuracy, way less memory, so the card you already own can train models you thought needed a rental.\n\nIt's a desktop app now too. Run Qwen, Gemma, DeepSeek or gpt-oss locally, train with LoRA, QLoRA or GRPO, export to GGUF, and point Claude Code or Codex at your local model with one command.\n\nNo GPU at all? They have free Colab notebooks.\n\n83K GitHub stars.\n\ngithub.com/unslothai/unsloth",
+  "video": "assets/2026-12-13.mp4",
+  "poster": "assets/2026-12-13-poster.png",
+  "status": "scheduled",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
