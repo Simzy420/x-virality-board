@@ -350,5 +350,16 @@
   "status": "scheduled",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-14",
+  "repo": "lobehub/lobehub",
+  "stars": 86666,
+  "text": "Day 1, the new agent read the whole team chat and said hi to everyone.\n\nWeek 1, someone dropped a feature request in Discord and nobody picked it up. The agent took it anyway. The team's only job was to accept the result.\n\nMonth 3, it rarely misses. Every correction it got along the way became a lesson it kept.\n\nThat's LobeHub. Super-agents that live in the chats you already use, like Discord, Slack, Telegram and WeChat. Plug in 40+ model providers or local models, and self-host it with Docker Compose.\n\n86K GitHub stars.\n\ngithub.com/lobehub/lobehub",
+  "video": "assets/2026-12-14.mp4",
+  "poster": "assets/2026-12-14-poster.png",
+  "status": "scheduled",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
