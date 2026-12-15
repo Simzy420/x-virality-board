@@ -361,5 +361,16 @@
   "status": "scheduled",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-15",
+  "repo": "abi/screenshot-to-code",
+  "stars": 81797,
+  "text": "Unpopular opinion: hand-coding a page from a mockup is a waste of your afternoon.\n\nscreenshot-to-code takes a screenshot, a Figma design or even a screen recording of a site and turns it into working code. HTML + Tailwind, React, Vue, Bootstrap or Ionic.\n\nIt can even render its own result in a headless browser and check it against your image.\n\n81K GitHub stars. MIT. Bring your own OpenAI, Claude or Gemini key.\n\ngithub.com/abi/screenshot-to-code",
+  "video": "assets/2026-12-15.mp4",
+  "poster": "assets/2026-12-15-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
