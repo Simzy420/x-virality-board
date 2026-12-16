@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "handle": "Big_Brain_Ape",
  "watchlist": [
   "thegreatest_sv",
@@ -10,11 +10,11 @@
   "0xcodez"
  ],
  "recommended_time": "7:30 AM Boise (MT)",
- "notes": "2026-12-15: abi/screenshot-to-code (81,797 stars). Hook: hot take ('Unpopular opinion'). Top watchlist hit: rohonchain 88.6K views (24/7 trading agents). Light design-canvas video.",
+ "notes": "Daily AI repo: openinterpreter/openinterpreter (69,087 stars). Hook: question opener + numbered list. Watchlist pushed GPT-6.3 Astra prompts, trading-agent blueprints, 'leaked prompt' hooks and GitHub repo lists; rohonchain top at ~106K views.",
  "hits": [
   {
    "account": "rohonchain",
-   "views": 88654,
+   "views": 105899,
    "url": "https://x.com/RohOnChain/status/2132526389538730117",
    "text": "i still don't understand why everyone is NOT building 24/7 trading agents with GPT-6.3 Astra\n\nGPT-6.3 Astra builds the MOST POWERFUL AI trading bots, feels trading AGI\n\ni wrote a 9-page blueprint on exactly how to find profitable strategies 24/7 with GPT-6.3 Astra\n\nalong with https://t.co/BFDZQLWmlJ https://t.co/U6OBwAcyMr",
    "repos": [],
@@ -22,8 +22,26 @@
    "star": true
   },
   {
+   "account": "rohonchain",
+   "views": 94965,
+   "url": "https://x.com/RohOnChain/status/2132841078470611454",
+   "text": "Send this to GPT-6.3 Astra before you go to sleep, it\u2019s going to change your life\u2026\n\nOvernight it researches whole market &amp; gives you a trading bot to find profitable strategies 24/7.\n\nSteal this before everyone starts using it: https://t.co/vnH5nGODHk https://t.co/U6OBwAcyMr",
+   "repos": [],
+   "created_at": "2026-12-15T14:11:54.000Z",
+   "star": true
+  },
+  {
+   "account": "bober_smart",
+   "views": 47340,
+   "url": "https://x.com/Bober_smart/status/2132920852777968113",
+   "text": "SOMEONE JUST LEAKED THE GROK BOT TRADING DESK PROMPT\n\nOne paste. 2 minutes. Zero code. It spins up an entire 6-agent hedge fund while you make coffee\n\nTHE CATCH: The bot that spots the trade is strictly banned from approving it. No AI grading its own homework\n\nHere is the exact https://t.co/qvXf738wSS https://t.co/M9JJzNYrdd",
+   "repos": [],
+   "created_at": "2026-12-15T19:28:53.000Z",
+   "star": true
+  },
+  {
    "account": "0xcodez",
-   "views": 20823,
+   "views": 31802,
    "url": "https://x.com/0xCodez/status/2132592888940843207",
    "text": "please don't touch your Skydive agents until you send this prompt to your GPT-6.3 Astra\n\nthis is f*cking game-changing\n\nit will set up rules for your Skydive agents so they move faster, work more precisely &amp; use the apps you allow https://t.co/PZSDBvPjyl https://t.co/3k1ZE6GKUf",
    "repos": [],
@@ -32,61 +50,34 @@
   },
   {
    "account": "cyrilxbt",
-   "views": 14747,
-   "url": "https://x.com/cyrilXBT/status/2132381326041088168",
-   "text": "This is INSANE \ud83e\udd2f\n\nGPT-6.3 Astra is free for 6 months!!!\n\nhttps://t.co/AJXbbGLs3n\n\nNo need to thank me",
+   "views": 13220,
+   "url": "https://x.com/cyrilXBT/status/2132808184687653278",
+   "text": "wait, are you saying gpt-astra 6.3 can pull my passwords straight out of my retinas? https://t.co/mjFS4jb16m",
    "repos": [],
-   "created_at": "2026-12-14T07:45:00.000Z",
+   "created_at": "2026-12-15T12:01:11.000Z",
    "star": true
   },
   {
    "account": "cyrilxbt",
-   "views": 7685,
-   "url": "https://x.com/cyrilXBT/status/2132403975802798278",
-   "text": "ANTHROPIC JUST RELEASED THE BLUEPRINT FOR BUILDING ALWAYS-ON AGENTS THAT CAN OPERATE 24/7\n\nhttps://t.co/0H7crKWnXJ\n\nstraight from the source: their official rundown of the 5 must-have components and it\u2019s completely FREE",
-   "repos": [],
-   "created_at": "2026-12-14T09:15:00.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 6765,
+   "views": 10069,
    "url": "https://x.com/cyrilXBT/status/2132694646593847703",
    "text": "dropped Claude Max\u2019s $200 plan\ud83d\ude33\n\nhttps://t.co/Hl6dQcmxvH\n\nscrew subscriptions\ud83d\ude21\n\nyou\u2019re welcome.",
    "repos": [],
    "created_at": "2026-12-15T04:30:01.000Z",
+   "star": true
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 8242,
+   "url": "https://x.com/cyrilXBT/status/2133143851875594438",
+   "text": "Texas bought Bitcoin at $87K.\n\nThe state's reserve is now down about half.\n\nAnd BTC just slipped back under $45K.\n\nHere's what's happening, and the one number most people are missing:\n\nThe good news first.\n\nBitcoin finally snapped its 9 week losing streak, closing last week up",
+   "repos": [],
+   "created_at": "2026-12-16T10:15:00.000Z",
    "star": false
   },
   {
    "account": "cyrilxbt",
-   "views": 6719,
-   "url": "https://x.com/cyrilXBT/status/2132391139747766647",
-   "text": "MOTION DESIGNERS CHARGE THOUSANDS FOR WHAT YOUR AI AGENT CAN NOW DO FOR FREE WITH THESE OPEN SOURCE REPOS.\n\n1. https://t.co/Tyg9eQ2uxG\n2. https://t.co/8IKqhritLb\n3. https://t.co/WKbEp9iNji\n4. https://t.co/eBOH3Crp9w\n5. https://t.co/mFgpqZ7rOp\n6. https://t.co/A7Hb0gYNbE\n7. https://t.co/wao7l4jVFO",
-   "repos": [],
-   "created_at": "2026-12-14T08:24:00.000Z",
-   "star": false
-  },
-  {
-   "account": "rohonchain",
-   "views": 6646,
-   "url": "https://x.com/RohOnChain/status/2132503077806858751",
-   "text": "follow this person if you want to make some serious money in 2027\n\nthey really never miss lol https://t.co/j5NLQZ5nAc",
-   "repos": [],
-   "created_at": "2026-12-14T15:48:48.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 5291,
-   "url": "https://x.com/cyrilXBT/status/2132430653853729102",
-   "text": "\ud83d\ude33 I gave this guide to an AI and asked it: How much of my work could a swarm of AI agents do without me?\n\nIt answered with a number I didn't want to hear.\n\nI closed my laptop and stared at the wall for a good while \ud83d\ude36\n\nTry it yourself, send this guide \ud83d\udc47 to ChatGPT or Claude and https://t.co/cGVMWllCnE",
-   "repos": [],
-   "created_at": "2026-12-14T11:01:01.000Z",
-   "star": false
-  },
-  {
-   "account": "cyrilxbt",
-   "views": 5125,
+   "views": 7916,
    "url": "https://x.com/cyrilXBT/status/2132743714246398083",
    "text": "GAME STUDIOS SPEND MONTHS ON WHAT AN AI AGENT CAN NOW START IN A WEEKEND WITH 5 FREE TOOLS.\n\nI'm not saying it'll make GTA.\n\nI'm saying a solo builder can now ship a real, playable 3D game.\n\nSave this stack.\n\n1. Blender MCP\nYour agent drives Blender for you. Models, scenes,",
    "repos": [],
@@ -95,11 +86,65 @@
   },
   {
    "account": "rohonchain",
-   "views": 5052,
+   "views": 7714,
+   "url": "https://x.com/RohOnChain/status/2132503077806858751",
+   "text": "follow this person if you want to make some serious money in 2027\n\nthey really never miss lol https://t.co/j5NLQZ5nAc",
+   "repos": [],
+   "created_at": "2026-12-14T15:48:48.000Z",
+   "star": false
+  },
+  {
+   "account": "0xcodez",
+   "views": 7551,
+   "url": "https://x.com/0xCodez/status/2132936249409245646",
+   "text": "hear me out, if you really want to create premier motion videos with Astra 6.3, send these 20 GitHub repos right to your ChatGPT / Codex \n\nthis is f*cking gold for GPT 6.3 - Astra\n\n01. Blender cinematic loops \u2192 Codex skill: direct a shot, render a seamless loop, reveal the https://t.co/fwAE5rFLMB https://t.co/3k1ZE6GKUf",
+   "repos": [],
+   "created_at": "2026-12-15T20:30:04.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 7304,
+   "url": "https://x.com/cyrilXBT/status/2132724847721771439",
+   "text": "Holy hell. If you\u2019re planning to crank out videos with GPT-6.3, do yourself a favor and save these 8 GitHub repos right now. They\u2019ll let you port over\u2014and then outdo everything Opus 5.5 has been showing off for the last few months.\n\n1) awesome-opus5-5-videos (~7.1k stars)\nThe",
+   "repos": [],
+   "created_at": "2026-12-15T06:30:02.000Z",
+   "star": false
+  },
+  {
+   "account": "rohonchain",
+   "views": 6335,
    "url": "https://x.com/RohOnChain/status/2132548829425893659",
    "text": "this is f*cking DANGEROUS\n\nFish just dropped an AI that hears EMOTION in live speech, not just the words\n\ntraders, point it at an earnings call &amp; it can catch the CEO hesitating on the one question that moves the stock\n\nopen-weight, 35B params &amp; it listens while it talks. try it: https://t.co/839gMaUOWZ",
    "repos": [],
    "created_at": "2026-12-14T18:50:36.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 5765,
+   "url": "https://x.com/cyrilXBT/status/2132678281640177676",
+   "text": "This is insane \ud83e\udd2f. \n\nChatgpt just gave us our own JARVIS  https://t.co/NCznfdtvWh",
+   "repos": [],
+   "created_at": "2026-12-15T03:25:00.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 5589,
+   "url": "https://x.com/cyrilXBT/status/2132762667530252473",
+   "text": "holy sh*t, they actually open-sourced it..\n\nhttps://t.co/hC7NRdZSSH\n\nthis basically upgrades gpt-6.3 astra into a full-blown video production studio: 100+ tools, 12 end-to-end pipelines. adobe might wanna sit down.",
+   "repos": [],
+   "created_at": "2026-12-15T09:00:19.000Z",
+   "star": false
+  },
+  {
+   "account": "cyrilxbt",
+   "views": 5096,
+   "url": "https://x.com/cyrilXBT/status/2132781464186155148",
+   "text": "Here\u2019s the wild part: once you give it a spin, it\u2019s basically impossible to put down.\n\nhttps://t.co/IUT2UnknqU",
+   "repos": [],
+   "created_at": "2026-12-15T10:15:00.000Z",
    "star": false
   }
  ]

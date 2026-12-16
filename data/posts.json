@@ -372,5 +372,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-16",
+  "repo": "openinterpreter/openinterpreter",
+  "stars": 69087,
+  "text": "Why does Kimi or DeepSeek feel dumber inside your coding agent than on its benchmarks?\n\nOften it's the harness, not the model.\n\nOpen Interpreter is a Codex fork built for low-cost models:\n\n1. /harness swaps the agent loop: claude-code, kimi-code, qwen-code, deepseek-tui, swe-agent\n2. /model switches providers mid-session\n3. Native sandboxing on macOS, Linux and Windows\n4. MCP, skills, hooks, AGENTS.md, ACP for your editor\n5. Drop-in for the Codex SDK with a one-line override\n\nOpen source (Apache-2.0), sitting at 69K stars on GitHub. Bring your own model key.\n\ngithub.com/openinterpreter/openinterpreter",
+  "video": "assets/2026-12-16.mp4",
+  "poster": "assets/2026-12-16-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
