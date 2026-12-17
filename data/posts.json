@@ -383,5 +383,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-17",
+  "repo": "NousResearch/hermes-agent",
+  "stars": 273765,
+  "text": "Meet Hermes Agent, the open-source AI agent from Nous Research that writes its own skills from experience and keeps improving them while you use it.\n\nIt saves what it learns to memory, searches its own past conversations for context and builds a picture of how you like things done. You can reach it from Telegram, Discord, Slack, WhatsApp, Signal or the terminal, give it scheduled jobs in plain English, and run it on a $5 VPS or a serverless backend that hibernates when idle. Bring any model: Nous Portal, OpenRouter, OpenAI or your own endpoint.\n\n273K GitHub stars, MIT licensed. The software is free; model API usage can still cost money.\n\ngithub.com/NousResearch/hermes-agent",
+  "video": "assets/2026-12-17.mp4",
+  "poster": "assets/2026-12-17-poster.png",
+  "status": "scheduled",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
