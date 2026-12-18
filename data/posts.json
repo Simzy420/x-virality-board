@@ -394,5 +394,16 @@
   "status": "scheduled",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-18",
+  "repo": "JuliusBrussee/caveman",
+  "stars": 127416,
+  "text": "Your coding agent just burned 63 tokens to say what takes 20.\n\nCaveman is an open-source skill and local proxy that makes Claude Code, Codex, Gemini CLI, and 30+ other agents say less and read less. It trims verbose answers and shrinks noisy logs, diffs, and test output before the model sees them, while keeping code exact and originals recoverable.\n\nTheir benchmark on 32 Claude Code tasks cut session cost by 42.9% with 32 of 32 passing. One command sets it up locally:\n\nnpx @caveman-ai/cli@latest\n\nApache-2.0, 127K GitHub stars. Free software; you still use your own model subscription or API key.\n\ngithub.com/JuliusBrussee/caveman",
+  "video": "assets/2026-12-18.mp4",
+  "poster": "assets/2026-12-18-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
