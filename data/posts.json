@@ -405,5 +405,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-19",
+  "repo": "Graphify-Labs/graphify",
+  "stars": 162625,
+  "text": "Grep reads your codebase like a flashlight in a dark room. Graphify hands your coding agent the whole blueprint.\n\nType /graphify in Claude Code, Cursor, Codex, or Gemini CLI and it turns your repo, docs, SQL schemas, and PDFs into a real knowledge graph (graph.html, GRAPH_REPORT.md, and graph.json) with zero vector store.\n\nCode maps parse locally via tree-sitter AST with no LLM cost, and every connection is tagged EXTRACTED or INFERRED so you know what came straight from source. Docs, PDFs, and media use your own model or API key for the semantic pass.\n\n162K stars, Apache-2.0.\n\ngithub.com/Graphify-Labs/graphify",
+  "video": "assets/2026-12-19.mp4",
+  "poster": "assets/2026-12-19-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
