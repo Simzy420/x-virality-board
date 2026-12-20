@@ -416,5 +416,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-20",
+  "repo": "mvanhorn/last30days-skill",
+  "stars": 86026,
+  "text": "Google ranks SEO blogs from 2023. Your AI agent can now search what real people said in the last 30 days instead.\n\n/last30days is an open-source skill for Claude Code, Cursor, Codex, and Gemini CLI that queries 15+ platforms in parallel and scores results by real engagement:\n\n- Reddit threads + top comment upvotes\n- X posts, replies, and breaking reactions\n- YouTube full transcripts + TikTok\n- Hacker News, GitHub, and Polymarket odds\n\nReddit, HN, Polymarket, and GitHub work out of the box; optional sources use your own keys or browser sessions (and your own agent/model). MIT licensed, 86K GitHub stars.\n\ngithub.com/mvanhorn/last30days-skill",
+  "video": "assets/2026-12-20.mp4",
+  "poster": "assets/2026-12-20-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
