@@ -427,5 +427,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-21",
+  "repo": "heygen-com/hyperframes",
+  "stars": 111360,
+  "text": "Editing a video by dragging timeline clips around is starting to feel like writing CSS in a table.\n\nHyperFrames (111K stars, Apache-2.0) lets Claude Code, Codex, or Cursor build and edit real MP4 videos out of plain HTML, CSS, and JS.\n\nDrop in footage or describe a cut, then ask for a bigger title, tighter pacing, or new captions\u2014it updates just that frame without re-rolling the whole video.\n\nRun it locally with the CLI (npx skills add heygen-com/hyperframes) using your own agent, or try HeyGen's Studio app (free tier + optional paid credits for cloud models).\n\ngithub.com/heygen-com/hyperframes",
+  "video": "assets/2026-12-21.mp4",
+  "poster": "assets/2026-12-21-poster.png",
+  "status": "scheduled",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
