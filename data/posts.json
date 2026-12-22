@@ -438,5 +438,16 @@
   "status": "scheduled",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-22",
+  "repo": "debpalash/VoiceStudio",
+  "stars": 133906,
+  "text": "Paying monthly for AI voice credits when your laptop can run 646 languages locally is wild.\n\nVoiceStudio (133K GitHub stars) is an open-source, fully-local ElevenLabs alternative:\n\nClone \u2014 turn a clean reference clip into natural speech\nDesign \u2014 describe any voice in plain words and generate it\nDub \u2014 translate and re-time video audio locally\nAutomate \u2014 dictation, transcription, audiobooks, local API & MCP\n\nRuns on macOS, Windows, and Linux on your own hardware. Free AGPL-3.0 local app (optional Pro/Cloud).\n\ngithub.com/debpalash/VoiceStudio",
+  "video": "assets/2026-12-22.mp4",
+  "poster": "assets/2026-12-22-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
