@@ -449,5 +449,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-23",
+  "repo": "usestrix/strix",
+  "stars": 81827,
+  "text": "Ship your app to AI hackers before real ones find it.\n\nStrix (81.8K stars, Apache-2.0) spins up autonomous AI penetration testers that attack your code dynamically inside a Docker sandbox instead of flagging static-scanner false positives:\n\n1. Point the CLI at your repo: strix --target ./app-directory\n2. Multi-agent pentesters run recon, probe your app, and prove every bug with a real PoC exploit\n3. Review validated findings, auto-generated patches, and CI/CD PR checks \u2014 or add it to Claude Code / Cursor via npx skills add usestrix/strix\n\nFree open-source CLI with Docker and your own LLM API key (optional Strix Cloud).\n\ngithub.com/usestrix/strix",
+  "video": "assets/2026-12-23.mp4",
+  "poster": "assets/2026-12-23-poster.png",
+  "status": "scheduled",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
