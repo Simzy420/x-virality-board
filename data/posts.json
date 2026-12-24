@@ -460,5 +460,16 @@
   "status": "scheduled",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-24",
+  "repo": "stablyai/orca",
+  "stars": 209808,
+  "text": "You closed your laptop at 5 PM. Your coding agents shouldn't have to.\n\nOrca (209.8K stars, MIT) turns your own Claude Code, Codex, or Grok subscription into a fleet of bots you can ping from Slack, Linear, GitHub, or your phone.\n\nHand a bug to a bot in its own isolated git worktree, let it run on your machine or an SSH server while your laptop sleeps, and review the diff line by line when the PR lands.\n\nDesktop (macOS, Windows, Linux) + iOS & Android companion apps. Bring your own agent subscription.\n\ngithub.com/stablyai/orca",
+  "video": "assets/2026-12-24.mp4",
+  "poster": "assets/2026-12-24-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
