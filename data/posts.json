@@ -471,5 +471,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-25",
+  "repo": "thedotmack/claude-mem",
+  "stars": 124091,
+  "text": "Most people still re-explain their entire repo every time they open a new coding session.\n\nClaude-Mem (124K stars, Apache-2.0) runs a quiet second agent beside Claude Code, Codex, Cursor, OpenCode, and 11 more agents. It watches your session, compresses what actually mattered into local memory (~/.claude-mem), and hands the next session a short index so it only pulls full details when needed.\n\nOne command to set it up locally: npx claude-mem install (free open source with your own model/API key; optional Cloud Sync).\n\ngithub.com/thedotmack/claude-mem",
+  "video": "assets/2026-12-25.mp4",
+  "poster": "assets/2026-12-25-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]

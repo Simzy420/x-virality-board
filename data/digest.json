@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "handle": "Big_Brain_Ape",
  "watchlist": [
   "thegreatest_sv",
@@ -10,129 +10,120 @@
   "0xcodez"
  ],
  "recommended_time": "7:30 AM Boise (MT)",
- "notes": "Watchlist meta: RohOnChain & 0xGenAi pushing Claude Opus 5.6 / Grok Bot trading bots (611k, 164k, 154k, 60k views); thegreatest_sv hitting on 2027 career/3D AI repos (153k, 60k, 28k). Today's pick: stablyai/orca (209,808 stars, MIT) \u2014 open-source ADE to run a fleet of coding bots (Claude Code, Codex, Grok) across parallel git worktrees, remote SSH servers, and iOS/Android mobile companion.",
+ "notes": "Claude-Mem (124,091 stars, Apache-2.0): persistent local memory for 15+ coding agents. Warm editorial paper + terracotta video, Fmaj7-Em7-Dm7-Cmaj7 108 BPM synth (-16.1 LUFS).",
  "hits": [
   {
    "account": "RohOnChain",
-   "views": 611865,
-   "likes": 464,
-   "bookmarks": 1638,
+   "views": 919363,
+   "likes": 576,
+   "bookmarks": 2023,
    "url": "https://x.com/RohOnChain/status/2135396213910581658",
    "created_at": "2026-12-22T15:25:05.000Z",
    "excerpt": "Claude Opus 5.6 builds MOST powerful trading agents. That can discover new profitable trading strategies for you 24/7. Feels like Trading AG"
   },
   {
    "account": "RohOnChain",
-   "views": 164540,
-   "likes": 559,
-   "bookmarks": 2038,
+   "views": 185930,
+   "likes": 612,
+   "bookmarks": 2185,
    "url": "https://x.com/RohOnChain/status/2135747174650790265",
    "created_at": "2026-12-23T14:39:41.000Z",
    "excerpt": "AI trading is about to create a new wave of online millionaires. i wrote a 10-page blueprint on EXACTLY how to turn Claude Opus 5.6 into a T"
   },
   {
    "account": "RohOnChain",
-   "views": 154024,
-   "likes": 719,
-   "bookmarks": 1710,
+   "views": 171137,
+   "likes": 757,
+   "bookmarks": 1553,
+   "url": "https://x.com/RohOnChain/status/2136123809237495949",
+   "created_at": "2026-12-24T15:36:18.000Z",
+   "excerpt": "Claude Opus 5.6.... just destroyed trading as a profession this FREE TradingView indicator turns every candlestick into data Opus 5.6 unders"
+  },
+  {
+   "account": "RohOnChain",
+   "views": 156039,
+   "likes": 717,
+   "bookmarks": 1712,
    "url": "https://x.com/RohOnChain/status/2135426695897469407",
    "created_at": "2026-12-22T17:26:13.000Z",
    "excerpt": "paste this prompts into Claude Opus 5.6 right now it will instantly build you a trading bot to hunt profitable trading strategies 24/7 it wi"
   },
   {
-   "account": "thegreatest_sv",
-   "views": 153691,
-   "likes": 1460,
-   "bookmarks": 2150,
-   "url": "https://x.com/thegreatest_sv/status/2135371479088795907",
-   "created_at": "2026-12-22T13:46:48.000Z",
-   "excerpt": "IF YOU WANT TO KEEP YOUR JOB IN 2027, START LEARNING THIS BEFORE YOUR BOSS DOES. seriously. everyone's still arguing about which AI model is"
-  },
-  {
-   "account": "thegreatest_sv",
-   "views": 60362,
-   "likes": 863,
-   "bookmarks": 1262,
-   "url": "https://x.com/thegreatest_sv/status/2135450765812752518",
-   "created_at": "2026-12-22T19:01:51.000Z",
-   "excerpt": "IF I WERE A 3D DESIGNER IN 2027, I'D BE TERRIFIED OF WHAT A STUDENT CAN BUILD WITH THESE 3 GITHUB REPOS. i took a 103-year-old anatomy illus"
-  },
-  {
-   "account": "0xGenAi",
-   "views": 60198,
-   "likes": 244,
-   "bookmarks": 400,
-   "url": "https://x.com/0xGenAi/status/2135223813415784514",
-   "created_at": "2026-12-22T04:00:02.000Z",
-   "excerpt": "I still don't understand why everyone isn't doing this yet. Put $60 into Grok Bot before bed. Woke up to $2,814. 8 hours. 44 trades. 31 of t"
-  },
-  {
    "account": "0xCodez",
-   "views": 53214,
-   "likes": 158,
-   "bookmarks": 237,
+   "views": 53921,
+   "likes": 159,
+   "bookmarks": 240,
    "url": "https://x.com/0xCodez/status/2135482132898132263",
    "created_at": "2026-12-22T21:06:30.000Z",
    "excerpt": "GPT-Ada &amp; Claude Opus 5.6 Uncensored Prompts https://t.co/UMAO36DIrr Save for later + 15 uncensored models!"
   },
   {
+   "account": "0xCodez",
+   "views": 44055,
+   "likes": 518,
+   "bookmarks": 1243,
+   "url": "https://x.com/0xCodez/status/2136102541427343379",
+   "created_at": "2026-12-24T14:11:47.000Z",
+   "excerpt": "holy f*ck, Lauren Tan just shared her personal 20 GitHub repos to build a Software Factory overnight. this is pure gold it will set you up w"
+  },
+  {
    "account": "thegreatest_sv",
-   "views": 28372,
-   "likes": 278,
-   "bookmarks": 282,
+   "views": 42397,
+   "likes": 353,
+   "bookmarks": 356,
    "url": "https://x.com/thegreatest_sv/status/2135802220662939850",
    "created_at": "2026-12-23T18:18:25.000Z",
    "excerpt": "YOU CAN NOW MODEL THE HUMAN EAR IN 3D AND WATCH HOW SOUND TURNS INTO ELECTRICAL SIGNALS. turn your sound on. the first note in this video is"
   },
   {
+   "account": "cyrilXBT",
+   "views": 30349,
+   "likes": 99,
+   "bookmarks": 21,
+   "url": "https://x.com/cyrilXBT/status/2135929708189770008",
+   "created_at": "2026-12-24T02:45:00.000Z",
+   "excerpt": "THE VIRAL \"GPT-6.3 ASTRA EYE TRACKER\" DIDN'T CATCH JIMMY FALLON. IT DREW A LINE. You've seen the clip. The Tonight Show. Sydney Sweeney acro"
+  },
+  {
    "account": "0xGenAi",
-   "views": 18055,
-   "likes": 124,
-   "bookmarks": 306,
-   "url": "https://x.com/0xGenAi/status/2135471262604443802",
-   "created_at": "2026-12-22T20:23:18.000Z",
-   "excerpt": "WHAT THE F*CK... Grok Bot can now cut your tax bill like a $300 per hour CPA, and you have until December 31 Elon Musk told people to show G"
+   "views": 25712,
+   "likes": 125,
+   "bookmarks": 383,
+   "url": "https://x.com/0xGenAi/status/2136125995820167639",
+   "created_at": "2026-12-24T15:44:59.000Z",
+   "excerpt": "I'm begging you to hire a Grok Bot whose only job is to fix your other Grok Bots I was correcting mine 61 times a week. 16 days later I'm do"
   },
   {
    "account": "0xCodez",
-   "views": 17751,
-   "likes": 99,
-   "bookmarks": 124,
+   "views": 20618,
+   "likes": 106,
+   "bookmarks": 144,
    "url": "https://x.com/0xCodez/status/2135830522177757261",
    "created_at": "2026-12-23T20:10:52.000Z",
    "excerpt": "f*ck, GPT Ada is just \"another level\" of model, but 99% of people will never get access to it... so after studying all OpenAI Ada papers, i "
   },
   {
    "account": "Bober_smart",
-   "views": 14224,
-   "likes": 119,
-   "bookmarks": 155,
+   "views": 18840,
+   "likes": 137,
+   "bookmarks": 198,
    "url": "https://x.com/Bober_smart/status/2135821069110186367",
    "created_at": "2026-12-23T19:33:19.000Z",
    "excerpt": "Still don't get why everyone isn't doing this. Elon Musk reposted this guide, and I pulled in $6,300 net over the past 9 days with this exac"
   },
   {
-   "account": "cyrilXBT",
-   "views": 12562,
-   "likes": 96,
-   "bookmarks": 22,
-   "url": "https://x.com/cyrilXBT/status/2135279924747338053",
-   "created_at": "2026-12-22T07:43:00.000Z",
-   "excerpt": "GPT-6.3 ASTRA JUST TURNED A FLEA MARKET INTO AN ATM. Someone filmed a table of random stuff. 15 seconds of video. Astra scanned it and flagg"
+   "account": "Bober_smart",
+   "views": 12663,
+   "likes": 137,
+   "bookmarks": 144,
+   "url": "https://x.com/Bober_smart/status/2136094034779046309",
+   "created_at": "2026-12-24T13:37:59.000Z",
+   "excerpt": "Everyone should be using this right now Boris Cherny, the guy who built Claude Code, posted how he uses Claude today. 17 hours later it's at"
   },
   {
    "account": "cyrilXBT",
-   "views": 12185,
-   "likes": 76,
-   "bookmarks": 12,
-   "url": "https://x.com/cyrilXBT/status/2135929708189770008",
-   "created_at": "2026-12-24T02:45:00.000Z",
-   "excerpt": "THE VIRAL \"GPT-6.3 ASTRA EYE TRACKER\" DIDN'T CATCH JIMMY FALLON. IT DREW A LINE. You've seen the clip. The Tonight Show. Sydney Sweeney acro"
-  },
-  {
-   "account": "cyrilXBT",
-   "views": 10627,
-   "likes": 80,
+   "views": 11093,
+   "likes": 81,
    "bookmarks": 15,
    "url": "https://x.com/cyrilXBT/status/2135716300173271216",
    "created_at": "2026-12-23T12:37:00.000Z",
@@ -140,52 +131,25 @@
   },
   {
    "account": "cyrilXBT",
-   "views": 9720,
-   "likes": 75,
-   "bookmarks": 6,
-   "url": "https://x.com/cyrilXBT/status/2135569079922511883",
-   "created_at": "2026-12-23T02:52:00.000Z",
-   "excerpt": "405 TO 7. THAT'S HOW CONGRESS JUST VOTED TO STOP YOU FROM BUYING A CHINESE CAR. Until at least 2042. These people can't agree on what day it"
+   "views": 9316,
+   "likes": 68,
+   "bookmarks": 3,
+   "url": "https://x.com/cyrilXBT/status/2136080703603523706",
+   "created_at": "2026-12-24T12:45:00.000Z",
+   "excerpt": "\"ANTHROPIC IS HIDING MODEL 8 AND SHIPPING YOU NERFED CLAUDE.\" That's the claim going viral since last few nights I checked it against Anthro"
   },
   {
    "account": "cyrilXBT",
-   "views": 9255,
-   "likes": 61,
-   "bookmarks": 0,
-   "url": "https://x.com/cyrilXBT/status/2135397473288179927",
-   "created_at": "2026-12-22T15:30:06.000Z",
-   "excerpt": "Stocks just had a strong week. Bitcoin didn't. Nasdaq +1.92%. S&P 500 +1.46%. BTC: $45,158, down 2.8% in 24 hours. It closed the week just $"
-  },
-  {
-   "account": "cyrilXBT",
-   "views": 9117,
-   "likes": 94,
-   "bookmarks": 87,
-   "url": "https://x.com/cyrilXBT/status/2135299405301621161",
-   "created_at": "2026-12-22T09:00:24.000Z",
-   "excerpt": "How to use Astra 6.3 to build a 24/7 trading bot https://t.co/PqePBl6C7C"
-  },
-  {
-   "account": "cyrilXBT",
-   "views": 7798,
-   "likes": 101,
-   "bookmarks": 60,
-   "url": "https://x.com/cyrilXBT/status/2135646653290107344",
-   "created_at": "2026-12-23T08:00:15.000Z",
-   "excerpt": "Simon Willison on how he uses LLMs to write code https://t.co/tiQVW3JyGu"
-  },
-  {
-   "account": "cyrilXBT",
-   "views": 7415,
-   "likes": 80,
-   "bookmarks": 20,
+   "views": 7792,
+   "likes": 81,
+   "bookmarks": 19,
    "url": "https://x.com/cyrilXBT/status/2135684352059252788",
    "created_at": "2026-12-23T10:30:03.000Z",
    "excerpt": "which AI models are actually worth paying for? https://t.co/BrxNnx94Sr"
   },
   {
    "account": "Bober_smart",
-   "views": 7386,
+   "views": 7570,
    "likes": 71,
    "bookmarks": 33,
    "url": "https://x.com/Bober_smart/status/2135728818820124688",
@@ -194,7 +158,7 @@
   },
   {
    "account": "cyrilXBT",
-   "views": 6753,
+   "views": 7066,
    "likes": 96,
    "bookmarks": 4,
    "url": "https://x.com/cyrilXBT/status/2135707270420058394",
@@ -202,94 +166,31 @@
    "excerpt": "JENSEN HUANG IS FUNDING ANTHROPIC. HE'S ALSO SPENDING $26 BILLION THAT COULD MAKE IT IRRELEVANT. Read that again. Nvidia owns a piece of Ant"
   },
   {
-   "account": "cyrilXBT",
-   "views": 6681,
-   "likes": 125,
-   "bookmarks": 78,
-   "url": "https://x.com/cyrilXBT/status/2135329576297586920",
-   "created_at": "2026-12-22T11:00:18.000Z",
-   "excerpt": "Google on prompt engineering https://t.co/Hb9gDkgysZ"
+   "account": "0xGenAi",
+   "views": 6532,
+   "likes": 43,
+   "bookmarks": 93,
+   "url": "https://x.com/0xGenAi/status/2135888187910475910",
+   "created_at": "2026-12-24T00:00:01.000Z",
+   "excerpt": "HOLY F*CK... Grok Bot can now run your life like a $5,000 a month personal assistant, and all it takes is 8 messages Elon Musk wrote this mo"
   },
   {
    "account": "cyrilXBT",
-   "views": 6638,
-   "likes": 67,
-   "bookmarks": 3,
-   "url": "https://x.com/cyrilXBT/status/2135207698786328974",
-   "created_at": "2026-12-22T02:56:00.000Z",
-   "excerpt": "THE RAIN IN THIS VIDEO ISN'T A SOUND EFFECT. AI built the 3D scene. Then it made the sound too. This is what OpenAI just announced with GPT-"
+   "views": 6403,
+   "likes": 121,
+   "bookmarks": 17,
+   "url": "https://x.com/cyrilXBT/status/2136005205858869309",
+   "created_at": "2026-12-24T07:45:00.000Z",
+   "excerpt": "\ud83d\udea8 STOP BLINDLY INSTALLING \"TRENDING\" AI AGENT SKILLS. JFrog just exposed an ongoing campaign called LeaderboardCoup that flooded https://t."
   },
   {
    "account": "cyrilXBT",
-   "views": 6481,
-   "likes": 78,
-   "bookmarks": 40,
-   "url": "https://x.com/cyrilXBT/status/2135359754067472678",
-   "created_at": "2026-12-22T13:00:13.000Z",
-   "excerpt": "An open-source project that tackles every flavor of shyness\u2026\u2026 https://t.co/GKaKknbiEP 47.6K stars, 100% open source. Fellas save this one to"
-  },
-  {
-   "account": "cyrilXBT",
-   "views": 6349,
-   "likes": 63,
-   "bookmarks": 5,
-   "url": "https://x.com/cyrilXBT/status/2135238149278425461",
-   "created_at": "2026-12-22T04:57:00.000Z",
-   "excerpt": "OPENAI JUST KILLED THE GAME STUDIOS AND YOU'RE NOT ALLOWED TO TOUCH IT. It's called GPT-Ada. Type a prompt. It builds the scene in Blender. "
-  },
-  {
-   "account": "cyrilXBT",
-   "views": 6206,
-   "likes": 59,
-   "bookmarks": 6,
-   "url": "https://x.com/cyrilXBT/status/2135599530645344553",
-   "created_at": "2026-12-23T04:53:00.000Z",
-   "excerpt": "I THOUGHT THIS WAS AN AI VIDEO MODEL. IT'S JUST CODE. GPT-Ada and Opus 5.6 got the exact same thriller prompt. No video generator. No stock "
-  },
-  {
-   "account": "cyrilXBT",
-   "views": 6043,
-   "likes": 63,
-   "bookmarks": 4,
-   "url": "https://x.com/cyrilXBT/status/2135665468501541370",
-   "created_at": "2026-12-23T09:15:01.000Z",
-   "excerpt": "ANTHROPIC JUST MADE OPUS SMARTER AND KEPT THE PRICE THE SAME. Here's what actually changed with Opus 5.6. Save this. &gt; 73% on Terminal Be"
-  },
-  {
-   "account": "cyrilXBT",
-   "views": 5853,
-   "likes": 77,
-   "bookmarks": 32,
-   "url": "https://x.com/cyrilXBT/status/2135627717169320062",
-   "created_at": "2026-12-23T06:45:00.000Z",
-   "excerpt": "RIP $20/month AI subscriptions \ud83d\ude33 https://t.co/GKaKknbiEP 63 ways to use AI for $0 no need to thank me"
-  },
-  {
-   "account": "cyrilXBT",
-   "views": 5725,
-   "likes": 63,
+   "views": 6238,
+   "likes": 64,
    "bookmarks": 2,
    "url": "https://x.com/cyrilXBT/status/2135770196329832689",
    "created_at": "2026-12-23T16:11:10.000Z",
    "excerpt": "\ud83d\udea8 BITCOIN JUST RIPPED TO $49.5K ON AN ANTHROPIC GITHUB REPO. THEN REALITY HIT. As of 9:45 AM ET, $BTC is back around $46,580 and $ETH is ne"
-  },
-  {
-   "account": "cyrilXBT",
-   "views": 5602,
-   "likes": 55,
-   "bookmarks": 6,
-   "url": "https://x.com/cyrilXBT/status/2135431424467750939",
-   "created_at": "2026-12-22T17:45:00.000Z",
-   "excerpt": "honestly Astra 6.3 was so unusable, until I sent it this\ud83d\ude33 https://t.co/GKaKknbiEP open sourced now thanks OpenAI engineers."
-  },
-  {
-   "account": "RohOnChain",
-   "views": 5310,
-   "likes": 37,
-   "bookmarks": 21,
-   "url": "https://x.com/RohOnChain/status/2135723542625071472",
-   "created_at": "2026-12-23T13:05:47.000Z",
-   "excerpt": "this is f*cking DANGEROUS MiniMax M4 + a better prompt just outscored Claude, GPT &amp; Gemini on 28 real finance jobs &gt; MiniMax M4: #1 o"
   }
  ]
 }
