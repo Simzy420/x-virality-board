@@ -482,5 +482,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-26",
+  "repo": "garrytan/gstack",
+  "stars": 145861,
+  "text": "Stop letting your coding agent push straight to main just because the tests are green.\n\nY Combinator CEO Garry Tan open-sourced gstack (145.9K stars, MIT) \u2014 a set of agent skills for Claude Code, Codex CLI, and more that forces real engineering discipline before code lands:\n\n\u2192 /office-hours \u2014 grills your idea one question at a time and writes a design doc before a line of code exists\n\u2192 /review \u2014 audits your whole branch, catches bugs passing tests miss, and fixes what it can prove\n\u2192 /gstack-ship \u2014 merges base, runs tests, checks docs, and opens a PR with proof of what was checked and how to undo it\n\u2192 Destructive-command guard that checks risky shell commands in Claude Code along the way\n\nFree MIT skills (runs on your own coding agent subscription).\n\ngithub.com/garrytan/gstack",
+  "video": "assets/2026-12-26.mp4",
+  "poster": "assets/2026-12-26-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
