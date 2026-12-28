@@ -493,5 +493,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-28",
+  "repo": "openclaw/openclaw",
+  "stars": 396963,
+  "text": "What if your AI assistant answered you in WhatsApp instead of another browser tab?\n\nOpenClaw is an open-source assistant that runs on your own computer and meets you in the chats you already use: WhatsApp, Telegram, Slack, Discord, iMessage, Teams, Signal and 20+ more. There are native apps for macOS, iOS, Android, Windows and Linux.\n\nYour state, memory and credentials stay on your hardware. Models like Claude, Codex or local ones plug in and can be swapped without changing anything else, and tools, skills and plugins extend what it can do.\n\nMIT licensed, with 397K GitHub stars. The software is free with no paid tier, but hosted model usage can still cost money.\n\ngithub.com/openclaw/openclaw",
+  "video": "assets/2026-12-28.mp4",
+  "poster": "assets/2026-12-28-poster.png",
+  "status": "scheduled",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
