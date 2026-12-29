@@ -504,5 +504,16 @@
   "status": "scheduled",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-29",
+  "repo": "tt-a1i/archify",
+  "stars": 115234,
+  "text": "115K stars. 10 kinds of diagrams. One HTML file to share.\n\nArchify gives Claude Code, Codex, Cursor and OpenCode a way to turn your idea or codebase into an interactive diagram that you can keep editing offline. It can also answer a technical question on a single page or walk you through a pull request.\n\nFree and open source under Apache-2.0; you'll still need your own coding agent.\n\ngithub.com/tt-a1i/archify",
+  "video": "assets/2026-12-29.mp4",
+  "poster": "assets/2026-12-29-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
