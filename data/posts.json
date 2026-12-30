@@ -515,5 +515,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-30",
+  "repo": "DietrichGebert/ponytail",
+  "stars": 222311,
+  "text": "The best code is often the code your AI agent never has to write. Ponytail (222K GitHub stars) is a skill for Claude Code, Codex, Cursor and other agents that pushes them to reuse existing code and built-in features first, while keeping validation, security and accessibility. In the project's date-picker example it used 10 lines instead of 335; the skill is free (MIT) and works with your own coding agent.\n\ngithub.com/DietrichGebert/ponytail",
+  "video": "assets/2026-12-30.mp4",
+  "poster": "assets/2026-12-30-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
