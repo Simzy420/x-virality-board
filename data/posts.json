@@ -526,5 +526,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2026-12-31",
+  "repo": "paperclipai/paperclip",
+  "stars": 125850,
+  "text": "Twenty open terminals vs. one dashboard. That's the difference Paperclip is built to make.\n\nAcross separate terminals: you check each AI agent yourself to see what it's doing.\nIn Paperclip: Claude Code, Codex, OpenClaw, Cursor, and other agents share one org chart, with goals, approvals, and budgets that can pause work at your limits.\n\nPaperclip has 125K GitHub stars and is free to self-host (MIT). You bring your own agents, and model usage may still cost money.\n\ngithub.com/paperclipai/paperclip",
+  "video": "assets/2026-12-31.mp4",
+  "poster": "assets/2026-12-31-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
