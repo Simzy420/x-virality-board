@@ -537,5 +537,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2027-01-01",
+  "repo": "HKUDS/DeepTutor",
+  "stars": 70220,
+  "text": "Dear people who keep bookmarking tutorials they never finish:\n\nThis year, put those resources to work with DeepTutor.\n\n\u2713 Collect PDFs, EPUBs, web pages, videos and audio\n\u2713 Build interactive books from your materials\n\u2713 Follow a learning path and test yourself with practice questions\n\u2713 Keep your memory and context across study sessions\n\nDeepTutor is an open-source personal AI tutor with 70K+ GitHub stars (Apache-2.0). You'll need to connect a model provider, and its usage may cost money.\n\ngithub.com/HKUDS/DeepTutor",
+  "video": "assets/2027-01-01.mp4",
+  "poster": "assets/2027-01-01-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
