@@ -548,5 +548,16 @@
   "status": "drafted",
   "post_url": null,
   "recommended_time": "7:30 AM Boise (MT)"
+ },
+ {
+  "date": "2027-01-02",
+  "repo": "upstash/context7",
+  "stars": 67282,
+  "text": "Developer: How do I set up a Next.js 16 proxy? use context7\n\nContext7 fetches current, version-specific docs and code examples and puts them straight into your coding agent's context. That helps avoid outdated examples and APIs that don't exist.\n\nSetup: npx ctx7 setup\nModes: CLI + skills, or MCP\nAgents: Cursor, Claude Code and other supported clients\n\nThe repo has 67K+ GitHub stars. Its server code is MIT licensed; the hosted service has rate limits, with a free API key available for higher ones.\n\ngithub.com/upstash/context7",
+  "video": "assets/2027-01-02.mp4",
+  "poster": "assets/2027-01-02-poster.png",
+  "status": "drafted",
+  "post_url": null,
+  "recommended_time": "7:30 AM Boise (MT)"
  }
 ]
